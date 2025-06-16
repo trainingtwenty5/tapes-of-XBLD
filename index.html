@@ -7,14 +7,8 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
 
-
-
-
-
   <meta charset="UTF-8" />
   <title>Training25 - ArcGIS Experience Builder — A Complete Guide</title>
-  
-  
   
   <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-SHZ7NK33X3"></script>
@@ -22,11 +16,8 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-
   gtag('config', 'G-SHZ7NK33X3');
 </script>
-  
-  
   
   <!-- Hotjar Tracking Code for https://trainingtwenty5.github.io/tapes-of-XBLD/ -->
 <script>
@@ -40,14 +31,8 @@
     })(window,document,'https://static.hotjar.com/c/hotjar-','.js?sv=');
 </script>
   
-  
-
 <!-- Mailchimp + Popup -->
 <link href="https://cdn-images.mailchimp.com/embedcode/classic-061523.css" rel="stylesheet" type="text/css">
-  
- <!-- cookie-scrip
-  <script type="text/javascript" charset="UTF-8" src="//cdn.cookie-script.com/s/724adfe6b0a772eeb0a0f0a22f623115.js"></script> --> 
-
   
   <style>
 :root {
@@ -71,11 +56,7 @@ body {
   overflow: hidden;
   display: flex;
   flex-direction: column;
-  
-  
 }
-
-
 
 /* Nagłówek */
 #header {
@@ -119,12 +100,6 @@ body {
   color: black;
 }
 
-
-
-
-
-
-
 #header-info {
   display: flex;
   gap: 15px;
@@ -132,11 +107,8 @@ body {
 }
 
 .info-box {
-
   background-color: black;
   color: white;
-  
-
   border-radius: 6px;
   padding: 8px 12px;
   font-size: 14px;
@@ -149,7 +121,6 @@ body {
   display: flex;
   align-items: center;
   gap: 8px;
-  
 }
 
 .alert-banner {
@@ -243,7 +214,6 @@ body {
 /* Styl pod A4 */
 #editor-wrapper {
   width: 200mm;
- 
   margin: 40px auto 40px; /* większy margin na dole */
   box-shadow: 0 0 20px rgba(0,0,0,0.1);
   background-color: white;
@@ -260,13 +230,7 @@ body {
   font-size: 16px;
   color: black;
   position: relative;
-
- 
 }
-
-
-
-
 
 /* Prawy panel (strony) - teraz jest obok lewego paska */
 #right-sidebar {
@@ -289,15 +253,12 @@ body {
 .page-item {
   padding: 10px 15px;
   margin: 4px 0;
-
   background-color: white;
   color: black;
   border-radius: 6px;
-
   font-size: 14px;
   cursor: pointer;
   margin-bottom: 8px;
-
   border: 2px solid black;
   transition: all 0.2s;
   text-align: left;
@@ -315,12 +276,6 @@ body {
   background-color: black;
   color: white;
 }
-
-
-	
-
-
-
 
 .task-btn {
   background-color: white;
@@ -351,15 +306,24 @@ body {
 }
 
 .task-btn.active {
-
   background-color: black;
   color: white;
 }
 
-
-
 .task-btn::before {
   content: "📁";
+}
+
+/* Pulsujący efekt dla task-btn */
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.03); }
+  100% { transform: scale(1); }
+}
+
+.task-btn.pulse {
+  animation: pulse 1.5s infinite;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
 }
 
 #json-viewer {
@@ -483,179 +447,147 @@ body {
   background: #a8a8a8;
 }
 
+/* Cookie Banner Styles */
+#cookie-banner {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: #003366;
+  color: white;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1000;
+  box-shadow: 0 -2px 10px rgba(0,0,0,0.2);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
 
+#cookie-banner p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.4;
+  max-width: 85%;
+}
 
+#cookie-banner a {
+  color: #fff8b3;
+  text-decoration: underline;
+  transition: color 0.3s;
+}
 
+#cookie-banner a:hover {
+  color: white;
+}
 
+#accept-cookies {
+  background: #fff8b3;
+  color: #003366;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s;
+  white-space: nowrap;
+  font-size: 14px;
+}
 
+#accept-cookies:hover {
+  background: white;
+  transform: translateY(-1px);
+}
 
+/* Footer Styles */
+.footer {
+  background-color: #000;
+  color: #fff;
+  padding: 25px 0 15px;
+  border-top: 1px solid rgba(255,255,255,0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin-top: auto;
+}
 
+.footer__container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  flex-direction: column;
+}
 
+.footer__content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 30px;
+  margin-bottom: 20px;
+}
 
+.footer__nav-site {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px 25px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
 
+.footer__nav-item a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
 
+.footer__nav-item a:hover {
+  color: rgb(3, 178, 199);
+}
 
+.footer__contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
 
+.footer__contact-details {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
 
+.footer__contact-label {
+  font-weight: 500;
+  margin-right: 5px;
+  color: #fff;
+  font-size: 14px;
+}
 
+.footer__contact a {
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.3s ease;
+  font-size: 14px;
+}
 
+.footer__contact a:hover {
+  color: rgb(3, 178, 199);
+}
 
+.footer__copyright {
+  text-align: center;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255,255,255,0.1);
+  font-size: 13px;
+  color: rgba(255,255,255,0.7);
+}
 
-
-
-
-
-
-
-
-
-
-
-
-
-  /* Cookie Banner Styles */
-  #cookie-banner {
-    position: fixed;
-    bottom: 0;
-    left: 0;
-    right: 0;
-    background: #003366;
-    color: white;
-    padding: 15px 20px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    z-index: 1000;
-    box-shadow: 0 -2px 10px rgba(0,0,0,0.2);
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-  }
-  
-  #cookie-banner p {
-    margin: 0;
-    font-size: 14px;
-    line-height: 1.4;
-    max-width: 85%;
-  }
-  
-  #cookie-banner a {
-    color: #fff8b3;
-    text-decoration: underline;
-    transition: color 0.3s;
-  }
-  
-  #cookie-banner a:hover {
-    color: white;
-  }
-  
-  #accept-cookies {
-    background: #fff8b3;
-    color: #003366;
-    border: none;
-    padding: 8px 20px;
-    border-radius: 4px;
-    cursor: pointer;
-    font-weight: bold;
-    transition: all 0.3s;
-    white-space: nowrap;
-    font-size: 14px;
-  }
-  
-  #accept-cookies:hover {
-    background: white;
-    transform: translateY(-1px);
-  }
-
-  /* Footer Styles */
-  .footer {
-    background-color: #000;
-    color: #fff;
-    padding: 25px 0 15px;
-    border-top: 1px solid rgba(255,255,255,0.1);
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    margin-top: auto;
-  }
-  
-  .footer__container {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 0 20px;
-    display: flex;
-    flex-direction: column;
-  }
-  
-  .footer__content {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    gap: 30px;
-    margin-bottom: 20px;
-  }
-  
-  .footer__nav-site {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 15px 25px;
-    list-style: none;
-    padding: 0;
-    margin: 0;
-  }
-  
-  .footer__nav-item a {
-    color: #fff;
-    text-decoration: none;
-    font-size: 14px;
-    font-weight: 500;
-    transition: color 0.3s ease;
-  }
-  
-  .footer__nav-item a:hover {
-    color: rgb(3, 178, 199);
-  }
-  
-  .footer__contact-info {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-  }
-  
-  .footer__contact-details {
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-  }
-  
-  .footer__contact-label {
-    font-weight: 500;
-    margin-right: 5px;
-    color: #fff;
-    font-size: 14px;
-  }
-  
-  .footer__contact a {
-    color: #fff;
-    text-decoration: none;
-    transition: color 0.3s ease;
-    font-size: 14px;
-  }
-  
-  .footer__contact a:hover {
-    color: rgb(3, 178, 199);
-  }
-  
-  .footer__copyright {
-    text-align: center;
-    padding-top: 20px;
-    border-top: 1px solid rgba(255,255,255,0.1);
-    font-size: 13px;
-    color: rgba(255,255,255,0.7);
-  }
-  
 @media (max-width: 768px) {
   #left-sidebar,
   #right-sidebar {
     position: fixed;
-  
-  
     height: calc(100vh - 60px);
     z-index: 999;
     transform: translateX(-100%);
@@ -675,14 +607,11 @@ body {
     display: block;
   }
   .alert-banner {
-  display: none;
-  
+    display: none;
   }
   #fullscreen-toggle {
-  display: none;
+    display: none;
   }
-  
-
 }
 
 @media (max-width: 768px) {
@@ -701,26 +630,8 @@ body {
   }
 }
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 .alert-banner {
-  background-color: #ff4d4d; /* jasnoczerwone tło */
+  background-color: #ff4d4d;
   color: #000;
   padding: 10px 20px;
   font-size: 14px;
@@ -735,8 +646,8 @@ body {
 }
 
 .banner {
-  background-color: #fff8b3; /* jasny żółty */
-  color: #333; /* ciemny tekst dla kontrastu */
+  background-color: #fff8b3;
+  color: #333;
   padding: 16px 24px;
   border: 1px solid #ffe066;
   border-radius: 8px;
@@ -745,7 +656,6 @@ body {
   text-align: center;
   box-shadow: 0 2px 6px rgba(0,0,0,0.1);
 }
-
 
 #fullscreen-toggle {
   position: absolute;
@@ -775,23 +685,8 @@ body {
   max-width: 100% !important;
 }
 
-
-
-
-
-
-
-
-
-
-
-
-
-
 /* Przyciski do chowania paneli */
 .sidebar-toggle {
- 
-	
   z-index: 100;
   background: #003366;
   color: white;
@@ -811,150 +706,11 @@ body {
   border-radius: 4px 0 0 4px;
 }
 
-
-
-
-
-
-
-
-
-
-<!--
-
-/* Responsywność */
-@media (max-width: 1200px) {
-  #editor-wrapper {
-    width: 90%;
-    padding: 20px;
-  }
-  
-  #editor {
-    width: 100%;
-  }
-}
-
-@media (max-width: 992px) {
-  :root {
-    --sidebar-width: 240px;
-  }
-}
-
 @media (max-width: 768px) {
-  #main-container {
-    flex-direction: column;
-    height: auto;
-    min-height: calc(100vh - 50px);
-  }
-  
-  #left-sidebar, 
-  #right-sidebar {
-    position: fixed;
-    top: 200px;
-    bottom: 0;
-    z-index: 90;
-    transform: translateX(-100%);
-  }
-  
-  #right-sidebar {
-    right: 0;
-    left: auto;
-    transform: translateX(100%);
-  }
-  
-  #left-sidebar.active {
-    transform: translateX(0);
-  }
-  
-  #right-sidebar.active {
-    transform: translateX(0);
-  }
-  
-  .sidebar-toggle {
-    display: block;
-  }
-  
-  #editor-container {
-    padding: 10px;
-    order: 1;
-  }
-  
-  #editor-wrapper {
-    width: 100%;
-    margin: 10px 0;
-    padding: 15px;
-  }
-  
-  #header ul {
-    font-size: 10px;
-  }
-  
-  #header h1 {
-    font-size: 18px;
-  }
-  
-  .info-box {
-    font-size: 12px;
-    padding: 6px 8px;
-  }
-  
-  .sidebar-section h3 {
-    font-size: 14px;
-  }
-  
-  .task-btn, .page-item {
-    font-size: 12px;
-    padding: 6px 10px;
-  }
-  
-  .banner {
-    padding: 12px;
-    font-size: 14px;
-  }
-}
-
-@media (max-width: 480px) {
-
-  
-  #header-info {
-    gap: 8px;
-  }
-  
-  .info-box {
-    white-space: normal;
-  }
-  
-  .alert-banner {
-    font-size: 12px;
-    padding: 8px 10px;
-  }
-}
-
-
-
-@media (max-width: 768px) {
-  #editor-container {
-    padding: 10px 10px 100px; /* np. większy padding na dole */
-  }
-  
-    #header {
-    padding: 20px 15px;
-  }
-}
-
-
-
-
-
--->
-
-@media (max-width: 768px) {
-  /* Ukryj wszystko oprócz elementów z klasą .keep-on-mobile */
   body > *:not(.keep-on-mobile) {
     display: none !important;
   }
 
-  /* Nagłówek - odpowiednio stylizowany */
   #header {
     position: static !important;
     background-color: #003366;
@@ -973,7 +729,7 @@ body {
     font-weight: bold;
     margin: 0;
     letter-spacing: 1px;
-    color: #fffdd0; /* złotawy kolor tekstu */
+    color: #fffdd0;
   }
 
   #header ul {
@@ -996,34 +752,6 @@ body {
     text-decoration: none;
   }
 
-  /* Komunikat ostrzegawczy */
-  .mobile-warning {
-    display: flex !important;
-    justify-content: center;
-    align-items: center;
-    width: 100%;
-   
-    padding: 0px;
-    background-color: white;
-    color: black;
-    text-align: left;
-    font-size: 16px;
-    font-weight: normal; /* usuń pogrubienie */
-    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
-    position: relative;
-    top: 0px; /* poza nagłówkiem */
-    left: 0;
-    right: 0;
-    z-index: 999;
-  }
-
-  .mobile-warning .warning-icon {
-    font-size: 24px;
-    color: orange;
-    margin-right: 10px;
-  }
-
-  /* Stopka */
   .footer {
     display: block !important;
     width: 100%;
@@ -1036,18 +764,14 @@ body {
 
   .footer__copyright {
     margin: 0;
-	padding: 10px;
+    padding: 10px;
     font-size: 12px;
   }
   
   .footer__container {
-  padding: 10px;
+    padding: 10px;
   }
-
-
-
 }
-
 
 @media (max-width: 768px) {
   #mc_modal_overlay {
@@ -1077,155 +801,66 @@ body {
   }
 }
 
+#mc_modal_overlay {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.7);
+  z-index: 9999;
+  display: none;
+  justify-content: center;
+  align-items: center;
+}
 
+#mc_embed_signup {
+  background: #fff;
+  padding: 30px;
+  max-width: 500px;
+  width: 90%;
+  box-shadow: 0 0 25px rgba(0,0,0,0.3);
+  border-radius: 10px;
+  position: relative;
+  font-family: Helvetica, Arial, sans-serif;
+}
 
+#mc_close_popup {
+  position: absolute;
+  top: 8px;
+  right: 12px;
+  background: none;
+  border: none;
+  font-size: 22px;
+  cursor: pointer;
+  color: #888;
+}
 
+#mc_embed_signup h2 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
 
+.mc-description {
+  font-size: 15px;
+  margin-bottom: 20px;
+  color: #333;
+}
 
-  #mc_modal_overlay {
-    position: fixed;
-    top: 0; left: 0;
-    width: 100%; height: 100%;
-    background: rgba(0,0,0,0.7);
-    z-index: 9999;
-    display: none;
-    justify-content: center;
-    align-items: center;
-  }
-
-  #mc_embed_signup {
-    background: #fff;
-    padding: 30px;
-    max-width: 500px;
-    width: 90%;
-    box-shadow: 0 0 25px rgba(0,0,0,0.3);
-    border-radius: 10px;
-    position: relative;
-    font-family: Helvetica, Arial, sans-serif;
-  }
-
-  #mc_close_popup {
-    position: absolute;
-    top: 8px;
-    right: 12px;
-    background: none;
-    border: none;
-    font-size: 22px;
-    cursor: pointer;
-    color: #888;
-  }
-
-  #mc_embed_signup h2 {
-    font-size: 22px;
-    margin-bottom: 10px;
-  }
-
-  .mc-description {
-    font-size: 15px;
-    margin-bottom: 20px;
-    color: #333;
-  }
-
-  #mc_success_message {
-    display: none;
-    color: green;
-    font-weight: bold;
-    margin-top: 15px;
-  }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-  #mc_modal_overlay {
-    position: fixed;
-    top: 0; left: 0;
-    width: 100%; height: 100%;
-    background: rgba(0,0,0,0.7);
-    z-index: 9999;
-    display: none;
-    justify-content: center;
-    align-items: center;
-  }
-
-  #mc_embed_signup {
-    background: #fff;
-    padding: 30px;
-    max-width: 500px;
-    width: 90%;
-    box-shadow: 0 0 25px rgba(0,0,0,0.3);
-    border-radius: 10px;
-    position: relative;
-    font-family: Helvetica, Arial, sans-serif;
-  }
-
-  #mc_close_popup {
-    position: absolute;
-    top: 8px;
-    right: 12px;
-    background: none;
-    border: none;
-    font-size: 22px;
-    cursor: pointer;
-    color: #888;
-  }
-
-  #mc_embed_signup h2 {
-    font-size: 22px;
-    margin-bottom: 10px;
-  }
-
-  .mc-description {
-    font-size: 15px;
-    margin-bottom: 20px;
-    color: #333;
-  }
-
-  #mc_success_message {
-    display: none;
-    color: green;
-    font-weight: bold;
-    margin-top: 15px;
-  }
-  
-  
-  
-  
-
-
+#mc_success_message {
+  display: none;
+  color: green;
+  font-weight: bold;
+  margin-top: 15px;
+}
 </style>
 </head>
 <body>
   <!-- Header with info -->
-  
-
-  
 <div id="header">
-
-
-
-
-
   <ul>
-  
-
-
     <!-- Logo -->
     <li style="color: white; font-size: 18px; font-weight: bold; margin-right: 30px;">
       <a style="text-decoration: none; color: white;" href="https://trainingtwenty5.github.io/tapes-of-XBLD/"  target="_self">E-learning Training25</a>
     </li>
-
 
     <li class="header__nav-item">
       <a href="https://training25.thinkific.com/#why" target="_self">Why Training 25</a>
@@ -1246,16 +881,7 @@ body {
       <a href="https://training25.thinkific.com/#foot" target="_self">Contact</a>
     </li>
   </ul>
-
 </div>
-
-<!--
-<div class="mobile-warning">
-  <span class="warning-icon">⚠️</span>
-  This page is not optimized for mobile devices. For best experience, please use a desktop computer.
-</div>-->
-  
-
 
 <div class="banner">
   This is the page where you can select tasks from the course 
@@ -1265,20 +891,14 @@ body {
     <a href="https://www.udemy.com/course/arcgis-xbld/?couponCode=XBLD14" target="_blank">
     --Special gift discount--
   </a>
- 
-
 </div>
 
   <!-- Main interface -->
   <div id="main-container">
     <!-- Przyciski do chowania paneli -->
-
     <button id="left-sidebar-toggle" class="sidebar-toggle">☰ Tasks: Select tape to load</button>
-
     <button id="right-sidebar-toggle" class="sidebar-toggle">☰ Pages</button>
     
-
-  
     <div id="left-sidebar">
       <div class="sidebar-section">
         <h3>Load Tape</h3>
@@ -1289,66 +909,40 @@ body {
         <div id="github-file-list"></div>
       </div>
     </div>
-	
-	
-	
-    	  
+	  
     <div id="editor-container">
       <div id="editor-wrapper">
-	  
-<button id="fullscreen-toggle">🡰🡲 Full Screen</button>
-	  	    
- 
+	    <button id="fullscreen-toggle">🡰🡲 Full Screen</button>
+	    
 	    <div id="header-info">
-    <div class="info-box" id="current-task-info">Task: Select tape to load</div>
-    <div class="info-box" id="current-page-info">Page: Not selected</div>
-	  </div>
+          <div class="info-box" id="current-task-info">Task: Select tape to load</div>
+          <div class="info-box" id="current-page-info">Page: Not selected</div>
+	    </div>
 	  
-	    <div id="editor">
-		
-
-		</div>
-
-   </div>
-  
-  
+	    <div id="editor"></div>
       </div>
-
-    
-
+    </div>
 	
     <div id="right-sidebar">
       <div class="sidebar-section">
-	   <h3>Pages</h3>
-	  		<div class="banner">
-choose currently displayed page</div>
-<br>
-       
+	    <h3>Pages</h3>
+	    <div class="banner">Choose currently displayed page</div>
+        <br>
         <div id="pageList"></div>
       </div>
     </div>
   </div>
 
-
-
-
-
-
-
 <script>
 function closePopupAndRedirect() {
-  // Zamknij popup
   document.getElementById('mc_modal_overlay').style.display = 'none';
-  
-  // Otwórz nową kartę z linkiem do Udemy
   window.open(
-  'https://www.udemy.com/course/arcgis-xbld/?referralCode=4358C636EADDAB1A4C69',
-  'UdemyCourse',
-  'width=800,height=600'
-);
+    'https://www.udemy.com/course/arcgis-xbld/?referralCode=4358C636EADDAB1A4C69',
+    'UdemyCourse',
+    'width=800,height=600'
+  );
 }
 </script>
-
 
 <!-- POPUP MODAL-->
 <div id="mc_modal_overlay">
@@ -1357,14 +951,14 @@ function closePopupAndRedirect() {
 
     <h2>Join the ArcGIS Experience Builder course community!</h2><br>
     <div class="mc-description">
-Subscribe to the newsletter to stay up to date with changes in the course and discover new updates — not only about ArcGIS Experience Builder. I’ll make sure the emails are few, but always interesting.
+Subscribe to the newsletter to stay up to date with changes in the course and discover new updates — not only about ArcGIS Experience Builder. I'll make sure the emails are few, but always interesting.
     </div>
     <form id="mc-embedded-subscribe-form">
       <div class="mc-field-group">
         <label for="mce-EMAIL">Your email <span class="asterisk">*</span></label>
         <input type="email" name="EMAIL" id="mce-EMAIL" class="required email" required>
       </div>
-      <div id="mc_success_message">Thanks! You’re on the list 😊</div>
+      <div id="mc_success_message">Thanks! You're on the list 😊</div>
       <div class="clear foot" style="margin-top: 20px;">
         <input type="submit" class="button" value="Sign me up">
       </div>
@@ -1405,13 +999,6 @@ Subscribe to the newsletter to stay up to date with changes in the course and di
     }, 3000); // close after 3 seconds
   });
 </script>
-
-
-
-
-
-
-
 
   <!-- Modal JSON Viewer -->
   <div id="json-viewer">
@@ -1477,50 +1064,57 @@ Subscribe to the newsletter to stay up to date with changes in the course and di
     };
 
     window.onload = function() {
+      setupSidebarToggles();
       loadStaticGitHubFileList();
-      updatePageList();
-      renderEditor();
-      updateHeaderInfo();
+      
+      // Automatically select the first task when page loads
+      setTimeout(() => {
+        const firstTaskBtn = document.querySelector('.task-btn');
+        if (firstTaskBtn) {
+          firstTaskBtn.click();
+          
+          // Add pulse effect to the second task after a delay
+          setTimeout(() => {
+            const taskButtons = document.querySelectorAll('.task-btn');
+            if (taskButtons.length > 1) {
+              taskButtons[1].classList.add('pulse');
+              
+              // Remove pulse effect after 10 seconds
+              setTimeout(() => {
+                taskButtons[1].classList.remove('pulse');
+              }, 10000);
+            }
+          }, 1000);
+        }
+      }, 500);
     };
 
+    function setupSidebarToggles() {
+      const leftToggle = document.getElementById('left-sidebar-toggle');
+      const rightToggle = document.getElementById('right-sidebar-toggle');
+      const leftSidebar = document.getElementById('left-sidebar');
+      const rightSidebar = document.getElementById('right-sidebar');
 
-function setupSidebarToggles() {
-  const leftToggle = document.getElementById('left-sidebar-toggle');
-  const rightToggle = document.getElementById('right-sidebar-toggle');
-  const leftSidebar = document.getElementById('left-sidebar');
-  const rightSidebar = document.getElementById('right-sidebar');
+      leftToggle.addEventListener('click', () => {
+        leftSidebar.classList.toggle('active');
+        rightSidebar.classList.remove('active');
+      });
 
-  leftToggle.addEventListener('click', () => {
-    leftSidebar.classList.toggle('active');
-    rightSidebar.classList.remove('active');
-  });
+      rightToggle.addEventListener('click', () => {
+        rightSidebar.classList.toggle('active');
+        leftSidebar.classList.remove('active');
+      });
 
-  rightToggle.addEventListener('click', () => {
-    rightSidebar.classList.toggle('active');
-    leftSidebar.classList.remove('active');
-  });
-
-  // Zamknij panele klikając poza nimi
-  document.addEventListener('click', (e) => {
-    if (!leftSidebar.contains(e.target) && e.target !== leftToggle) {
-      leftSidebar.classList.remove('active');
+      // Zamknij panele klikając poza nimi
+      document.addEventListener('click', (e) => {
+        if (!leftSidebar.contains(e.target) && e.target !== leftToggle) {
+          leftSidebar.classList.remove('active');
+        }
+        if (!rightSidebar.contains(e.target) && e.target !== rightToggle) {
+          rightSidebar.classList.remove('active');
+        }
+      });
     }
-    if (!rightSidebar.contains(e.target) && e.target !== rightToggle) {
-      rightSidebar.classList.remove('active');
-    }
-  });
-}
-
-// Uruchom funkcję przy załadowaniu strony
-window.onload = function () {
-  setupSidebarToggles();
-        loadStaticGitHubFileList();
-      updatePageList();
-      renderEditor();
-      updateHeaderInfo();
-};
-
-
 
     function updateHeaderInfo() {
       const taskInfo = document.getElementById('current-task-info');
@@ -1571,11 +1165,6 @@ window.onload = function () {
             alert(`Failed to load ${tapeNames[fileName] || fileName}: ${err.message}`);
           }
         };
-
-        // Highlight first button by default
-        if (index === 0) {
-          btn.classList.add('active');
-        }
 
         container.appendChild(btn);
       });
@@ -1630,28 +1219,27 @@ window.onload = function () {
                   element.textContent = elementData.content;
                   break;
                   
-          
-				case 'image':
-				  const container = document.createElement('div');
-				  container.className = 'image-container';
-				  const img = document.createElement('img');
-				  img.src = elementData.content || '';
-				  img.style.display = 'block';
+                case 'image':
+                  const container = document.createElement('div');
+                  container.className = 'image-container';
+                  const img = document.createElement('img');
+                  img.src = elementData.content || '';
+                  img.style.display = 'block';
 
-				  let defaultWidth = elementData.style?.width || '200px';
-				  let defaultHeight = elementData.style?.height || '150px';
+                  let defaultWidth = elementData.style?.width || '200px';
+                  let defaultHeight = elementData.style?.height || '150px';
 
-				  // Jeśli to urządzenie mobilne, zmniejsz domyślne rozmiary
-				  if (window.innerWidth < 768) {
-					defaultWidth = elementData.style?.width || '120px';
-					defaultHeight = elementData.style?.height || '90px';
-				  }
+                  // Jeśli to urządzenie mobilne, zmniejsz domyślne rozmiary
+                  if (window.innerWidth < 768) {
+                    defaultWidth = elementData.style?.width || '120px';
+                    defaultHeight = elementData.style?.height || '90px';
+                  }
 
-				  container.style.width = defaultWidth;
-				  container.style.height = defaultHeight;
-				  container.appendChild(img);
-				  element = container;
-				  break;
+                  container.style.width = defaultWidth;
+                  container.style.height = defaultHeight;
+                  container.appendChild(img);
+                  element = container;
+                  break;
               }
               
               if (element) {
@@ -1769,52 +1357,15 @@ window.onload = function () {
     }
   </script>
   
-
-
-
-
-
-
-
 <!-- Cookie Banner -->
 <div id="cookie-banner">
   <p>We use cookies to ensure you get the best experience on our website. By clicking "Accept", you agree to our use of cookies in accordance with our <a href="https://beggars.com/cookiepolicy/"  target="_blank" style="color: #fff8b3;">Cookie Policy</a>.</p>
   <button id="accept-cookies">Accept</button>
 </div>
 
-<!-- Footer
-<footer class="footer">
-  <div class="footer__container">
-    <div class="footer__content">
-      <ul class="footer__nav-site">
-        <li class="footer__nav-item"><a href="https://trainingtwenty5.github.io/tapes-of-XBLD/">Home</a></li>
-        <li class="footer__nav-item"><a href="https://training25.thinkific.com/#why">Why Training 25</a></li>
-        <li class="footer__nav-item"><a href="https://training25.thinkific.com/pages/Lecture-Plan">Our product</a></li>
-        <li class="footer__nav-item"><a href="https://www.udemy.com/course/arcgis-xbld/?referralCode=4358C636EADDAB1A4C69">Get Started</a></li>
-        <li class="footer__nav-item"><a href="https://training25.thinkific.com/#FAQ">FAQ</a></li>
-        <li class="footer__nav-item"><a href="https://training25.thinkific.com/#about">About</a></li>
-        <li class="footer__nav-item"><a href="https://training25.thinkific.com/#foot">Contact</a></li>
-      </ul>
-      <div class="footer__contact-info">
-        <div class="footer__contact-details">
-          <div class="footer__contact">
-            <span class="footer__contact-label">Email:</span>
-            <a href="mailto:DanielBuchar@training25.pl">DanielBuchar@training25.pl</a>
-          </div>
-        </div>
-      </div>
-    </div>
-    <div class="footer__copyright">
-      &copy; <span id="year"></span> Training25. All rights reserved.
-    </div>
-  </div>
-</footer> -->
-
-
-  
-  <script>
+<script>
 const toggleButton = document.getElementById('fullscreen-toggle');
-const editorContainer = document.getElementById('editor-container'); // Poprawiony selektor
+const editorContainer = document.getElementById('editor-container');
 
 toggleButton.addEventListener('click', () => {
   if (!document.fullscreenElement) {
@@ -1848,13 +1399,7 @@ document.addEventListener('fullscreenchange', () => {
 document.addEventListener('fullscreenerror', (err) => {
   console.error('Błąd pełnego ekranu:', err);
 });
-
-
-
 </script>
-
-
-
 
 <script>
   // Funkcja sprawdzająca ciasteczko
@@ -1891,13 +1436,7 @@ document.addEventListener('fullscreenerror', (err) => {
 
   // Dodatkowo po zmianie rozmiaru ekranu
   window.addEventListener('resize', checkCookieAccepted);
-  
-  
-  
 </script>
 
-
 </body>
-
-
 </html>
