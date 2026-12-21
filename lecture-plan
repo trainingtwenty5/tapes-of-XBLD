@@ -1,0 +1,1004 @@
+napisz do tego ładny i przejrzysty css: 
+
+<p>
+<tytuł> & nbsp; Plan wykładowy - ArcGis Experience Builder & mdash;Kompletny przewodnik i nbsp; </itle>
+</p>
+
+<h1 style = "text -align: Center; Margin: 0; Wyściółka: 0;"> Plan wykładowy - ArcGis Experience Builder & mdash;Kompletny przewodnik </h1>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Rozdział Sekcja 1-Pierwsze kroki </iv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+<br>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Wykład: edycja naszego pierwszego arcGis Experience Builder </iv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0,9EM; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład podkreśla przyjazność użytkownika aplikacji Builder, narzędzie w ArcGisise.Suite online.Umożliwia użytkownikom łatwe dodawanie nowych elementów do swoich projektów GIS poprzez prosty interfejs przeciągania i upuszczania, bez potrzeby zaawansowanego umiejętności programowania. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> instruktor wspomina o intuicyjności aplikacji, co sugeruje, że krzywa uczenia się nowych użytkowników nie jest stroma.Po ukończeniu kursu uczniowie powinni być biegli w korzystaniu z konstruktora doświadczeń i zrozumieniu jego pełnego potencjału. </li>
+<li style = "font-size: 0,9EM; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład podkreśla również cel kursu, który jest pogłębienie uczniów &#39;Wiedza i umiejętności w korzystaniu z konstruktora doświadczeń.Kurs ma na celu odkrycie „tajemnic”lub zaawansowane funkcje tego elastycznego konfiguratora, którego użytkownicy mogli się nie spotkać. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Wykład: Co to jest ArcGis Experience Builder i po co go używać? </viv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+<br>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Wykład: dane do pobrania użyte podczas kursu </iv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład koncentruje się na tym, jak dodawać dane z kursu do zasobów internetowych ArcGIS.Można tego dokonać, nawigując do karty kursu i powierzając dane, które początkowo są przechowywane na dysku komputera. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Istnieją dwie metody dodawania danych do ArcGis online.Pierwsza metoda polega na przeciąganiu danych z dysku komputera bezpośrednio do interfejsu online ArcGIS.Druga metoda wymaga kliknięcia nowego elementu &#39;a następnie wybór danych z dysku komputerowego. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Po wybraniu danych kluczowe jest określenie &#39; plik geodatabaza &#39;ponieważ dane są przechowywane w geobazie.Użytkownik powinien również wybrać utworzenie usługi hostowanej. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> W końcowym kroku użytkownik może zmodyfikować nazwę pliku, zmienić swoją lokalizację w ArcGis Online Resources iDodaj tagi i podsumowanie.Kluczowym wynosem tego materiału jest zrozumienie procesu dodawania zasobów do ArcGIS online. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Wykład: Opis danych użytych podczas kursu </iv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład omawia proces dodawania danych do zasobów internetowych ArcGIS i badania tabel atrybutów.Dane te są podzielone na warstwy, z których każda zawiera różne atrybuty. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> podkreśla się znaczenie tabel atrybutów, ponieważ pozwala użytkownikowi identyfikować określone lokalizacje i funkcje.Na przykład jedna tabela atrybutów identyfikuje ID Valley ID i nazwę doliny, umożliwiając użytkownikowi ustalenie, która dolina zawiera wybraną kolejkę kablową. </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Ostatnia warstwa zawiera bardziej szczegółowe atrybuty, takie jak identyfikator, nazwa nachylenia, poziom nachylenia, nachylenie narciarskie, nachylenie narciarskieDystans, ID Valley i nazwa doliny.Informacje te nie tylko łączą wybrane nachylenie narciarskie z odpowiednią doliną, ale także zapewniają cechy nachylenia, takie jak poziom odległości i trudności, od czarnych po czerwone lub niebieskie zbocza.Te dane będą używane podczas tego kursu. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Wykład: konfiguracja mapy internetowej </viv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład koncentruje się na tworzeniu i dostosowaniu mapy internetowej za pomocą ArcGIS Online.Proces obejmował dodawanie warstw danych, dostosowywanie ich kolejności wyświetlania i definiowanie unikalnych stylów dla każdej warstwy. </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Kluczowym aspektem dyskusji była stylizacja zboczy Ski &#39;warstwa.Prezenter wykazał, jak uzyskać dostęp do edycji warstwy i stosować style na podstawie poziomów nachylenia narciarstwa.Obejmowało to dopasowywanie kolorów według różnych cech poziomów nachylenia narciarstwa. </li>
+<li style = "font-size: 0,9EM; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład obejmował również dostosowanie kolejek &#39; liny &#39;oraz dolinę &#39;warstwy.Prezenter zmienił kolor kolejek liny, przypisując unikalny kolor do każdej doliny.Co więcej, jasność dolin została dostosowana, aby były bardziej wizualnie odmienne od stoków narciarskich. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Po pełnym dostosowaniu mapa została zapisana i wyeksportowana do dalszego użycia.Proces ten był przykładem, w jaki sposób użytkownicy mogą modyfikować wizualny wygląd swoich map internetowych w ArcGIS Online, podkreślając znaczenie reprezentacji wizualnej w aplikacjach GIS. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Wykład: O czym jest ten kurs, jego zarys i docelowych odbiorców? </viv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+<br>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Wykład: dwie ścieżki poświęcone temu kursowi (tryb normalny i letni) </iv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+<br>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Rozdział Sekcja 2-ArcGIS Experience Builder: Interface, Dostosowanie i dane </viv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+<br>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Wykład: Interfejs Service and Application Temat </iv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0.9em; text-align: left; margines: 0; wyściółka: 0;"> Wykład omawia tworzenie i nawigację aplikacji konstruktora doświadczeń w Arcgis Online. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Interfejs konstruktora doświadczenia pozwala tworzyć aplikacje za pomocą szablonów, takich jak strona pełna strona, siatka i strona przewijania.</li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Górny pasek interfejsu zapewnia opcje blokowania widżetów, podglądu widoku, przełączania na tablet lub tryb smartfona,cofnij zmiany i opublikuj aplikację.Zapewnia również opcje zapisania aplikacji, usuwania jej lub zmiany ustawień publikacji. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Panelu po lewej stronie umożliwia dodanie różnych rodzajów widżetów do mapy.W zależności od wybranego widżetu, opcje konfiguracji pojawiają się po prawej stronie. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Aplikacja oferuje możliwość podglądu aplikacji na różnych szerokościach i długościach urządzeń oraz zobaczyć, jak będzie onaSpójrz przed publikacją. </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Źródła danych, takie jak całe mapy lub poszczególne warstwy, można podłączyć do aplikacji.Jeśli widżet korzysta z usługi, można go dodać, wskazując nową usługę. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wygląd aplikacji można dostosować za pomocą kilku stylów graficznych, a preferencje można zmodyfikować, aby dostosować się do dostosowaniado wybranych kolorów. </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Ustawienia ogólne aplikacji można zmienić, takie jak ikona, która pojawia się w przeglądarce, obraz odpowiedzialny obraz odpowiedzialny obraz odpowiedzialny obraz odpowiedzialny obraz odpowiedzialny obraz odpowiedzialny obraz odpowiedzialny obraz odpowiedzialny obrazza to, jak konstruktor doświadczeń wyświetla kafelki, podsumowanie, zmiany czasu, kontrola adresu URL i ustawienia prywatności. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Aplikacja pozwala również na dodanie usług narzędziowych, które mogą dostarczyć elementy takie jak geocoding lub dane związane z sieciąAnaliza. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Aplikacja zapewnia funkcjonalność linków URL, których można użyć do zmiany kształtu adresu URL i wysyłania adresu URL i wysyłaniakonkretne widoki mapy dla innych. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Prawa boczna z prawej strony umożliwia ukrywanie kontekstowego paska, regulację skali i uruchamianie widokuaplikacji. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Wykład: integracja z danymi GIS </viv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład koncentruje się na tym, jak dodać dane do konstruktora doświadczenia, zaawansowanego narzędzia do tworzenia aplikacji GIS, które jest częścią częściSuite technologii ESRI.Procedura obejmuje wybór danych i dodawanie danych &#39;z karty danych. </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Można użyć różnych źródeł danych do wypełnienia aplikacji konstruktora doświadczeń.Obejmują one mapy internetowe z zasobów osobistych, dane z grup organizacyjnych, zasoby z ArcGIS online oraz zasoby z żywego atlasu.Dane mogą również być w postaci scen internetowych, które można bezpośrednio dodać do aplikacji Builder. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wraz z całymi mapami i scenami internetowymi konstruktor doświadczeń umożliwia użycie pojedynczych warstw, do których można się odwołać w trakcie w trakcie w trakcie w trakcie, które można się odwoływać w trakcieproces tworzenia aplikacji.Po wybraniu wszystkich elementów można je obejrzeć i potwierdzić. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Po dodaniu zasobów do aplikacji konstruktora doświadczeń można obejrzeć liczbę elementów w każdym zasobie.Na przykład mapa internetowa może zawierać trzy warstwy, a etap internetowy może zawierać cztery warstwy.Ta funkcja zapewnia jasne zrozumienie treści i struktury dodanych zasobów. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1em; font-Weight: Bold;"> Rozdział Sekcja 3-Zaawansowana projektowanie od zera </iv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+<br>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Wykład: Zarządzanie stronami </iv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład podkreśla manipulację i zarządzanie stronami w aplikacji konstruktora doświadczeń, która obejmuje dodawanie nowych stron, zmianę nazwy nazwy, zmianę nazwy nazwyi wybieranie odpowiednich widżetów dla każdej strony. </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład wyjaśnia proces dodawania elementów takich jak nagłówek i stopka do aplikacji.Można je dostosować lub usuwać zgodnie z preferencjami użytkownika.Ponadto strony mogą być tymczasowo wyłączone podczas budowy lub modyfikacji, aby zapobiec dostępowi użytkownika. </li>
+<li style = "font-size: 0,9EM; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład wprowadza koncepcję duplikatujących stron w aplikacji budowniczej.Ta funkcja zapewnia sieć bezpieczeństwa dla programistów, umożliwiając im eksperymentowanie z modyfikacjami lub testami na zduplikowanej stronie bez ryzyka uszkodzenia oryginału. </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Omówiono koncepcję strony głównej.To jest pierwsza strona, którą użytkownik widzi po zalogowaniu.Ustawienie strony głównej można zmienić na dowolną stronę, taką jak strona 3, i będzie to pierwsza strona, którą użytkownik widzi po odświeżeniu aplikacji. </li>
+<li style = "font-size: 0,9EM; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład kończy podsumowanie, że strony w budowniczym doświadczeń można tworzyć, przemianować, powielane i usunięte i usunięte.W tym środowisku można również zarządzać nagłówkami i stopami. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1em; font-Weight: Bold;"> Wykład: Zarządzanie podmiotami </iv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład omówił funkcje oferowane przez aplikację Builder Experience.Kluczowe punkty obejmują możliwość skutecznego zarządzania przestrzenią aplikacji poprzez grupowanie stron w folderze.Umożliwia to użytkownikom opracowywanie poszczególnych stron w określonym folderze i utrzymanie dobrze zorganizowanej domeny. </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykładowca podkreślił również możliwość osadzenia linku URL w aplikacji, zapewniając opcję integracji zasobów zewnętrznychlub łączenie się z innymi odpowiednimi stronami lub stronami. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Podkreślono elastyczność aplikacji dla konstruktora doświadczenia, szczególnie funkcja, która pozwala użytkownikom zmienić kolejnośćstron w aplikacji, ułatwiając konfigurowalny i przyjazny dla użytkownika interfejs. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> wykład: zarządzanie oknem </iv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład omawia funkcjonalność różnych rodzajów okien w aplikacji GIS, którą można wykorzystać do poinformowania o tym, aby poinformować o tymUżytkownik o konkretnych problemach lub funkcjach aplikacji.Trzy główne typy okien to okno alarmowe, rozszerzalne okna i zakotwiczone okno.Każdy ma swoje unikalne cechy i może być dostosowywane zgodnie z potrzebami aplikacji. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> okno ostrzegawcze można zmodyfikować dla poszczególnych problemów.Jest to wysoce wygodne do wyboru poszczególnych elementów, zwłaszcza podczas napotkania ich po raz pierwszy.Rozszerzalne okna są większe i bardziej kompleksowe.Zakotwiczone okno jest na stałe umieszczane w aplikacji bez wpływu na jego lokalizację, ale można je przypisać do widżetu dla ulepszonej funkcjonalności. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład omawia również opcje dostosowywania tych okien.Mogą one obejmować dodawanie grafiki, konfigurowanie przycisków funkcjonalnych i dostosowanie wyglądu okna.Użytkownicy mogą przesłać zdjęcie, przygotować link URL lub zmienić kolor okna.Okno można również ustawić na zamknięcie, gdy użytkownik kliknie poza oknem aplikacji lub klikając „x”przycisk.Opcja „nigdy więcej nie pokazuje go”Można również skonfigurować w celu stałych okien informacji. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wreszcie wykład wyjaśnia, jak skonfigurować aplikację, aby otworzyć określone okna w określonych punktach.Na przykład okno można ustawić tak, aby pojawiło się zaraz po włączeniu aplikacji lub inne okno może pojawić się, gdy użytkownik nawiguje na inną stronę.Ustawienia te można dostosować za pomocą „Otwórz za pomocą okna”opcja. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Wykład: Modyfikowanie pozycji widżetów </iv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0,9EM; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład podkreśla elastyczność pozycjonowania widżetu w aplikacjach ArcGIS.Użytkownicy mogą dostosować lokalizację poszczególnych widżetów, w tym odległość od wybranych krawędzi, za pomocą procentowego suwaka.Widżety mogą również rozciągać się do pełnej szerokości aplikacji lub wyrównać z górnymi lub dolnymi krawędziami. </li>
+<li style = "font-size: 0,9EM; text-align: lewy; margines: 0; wyściółka: 0;"> Położenie widżetów można zablokować, aby zapobiec niezamierzonym ruchowi.Wskazuje to symbol kłódki w lewym górnym rogu widżetu.I odwrotnie, widżety można odblokować, aby je zmienić lub zmienić położenie w razie potrzeby. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> widżety można zduplikować lub usunąć z interfejsu aplikacji.Duplikat widżetów można przechowywać na liście „oczekujących”do późniejszego użycia.Te widżety utrzymują ustawienia konfiguracji, umożliwiając wydajne ponowne użycie. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> System zapewnia wizualne sprzężenie zwrotne dla pozycjonowania widżetów, takie jak czerwone linie wskazujące przestrzeń między widżetami lub odległość od odległości od odległości od odległości odAplikacja - krawędź.Pomaga to użytkownikom szybko i dokładnie układać widżety. </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład zauważa, że ​​funkcjonalność pozycjonowania widżetu nie zależy od odblokowania układu.Jeśli jednak układ jest zablokowany, niektóre opcje mogą być ograniczone, na przykład możliwość usuwania elementów. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Wykład: Układ kolumny, wiersze, stały panel </iv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład koncentruje się na aranżacji strony internetowej, w szczególności wykorzystanie widżetów w aplikacji.W kontekście GIS widżety mogą być powiązane z aplikacją internetową dla ArcGIS, która umożliwia dostosowywanie i konfigurację aplikacji internetowych GIS bez pisania żadnego kodu. </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Omówiono trzy typy widżetów: panel, wiersze i kolumny.W GIS widżety reprezentują samodzielne jednostki funkcjonalności, które wykonują określone zadania, takie jak zapytanie, geoprocessing itp. Chociaż dokładne funkcjonalność panelu, wierszy i kolumn nie były jasno określone, wydają się być związane z układem strony internetowej i prezentacją treści. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> wykład dotyczył również dodawania przycisków i zdjęć do komponentów, co sugeruje nacisk na interfejs użytkownika i użytkownika użytkownikaDoświadczenie projektowania w aplikacjach GIS.Te elementy mogą dodawać interaktywność i atrakcyjność wizualną do aplikacji internetowych GIS. </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykładowca omówił również koncepcję „stałego panelu”który może być sposobem zarządzania miejscem ekranu w aplikacji, być może w celu zapobiegania wyglądowi suwaka, gdy zawartość przekracza rozmiar ekranu.W GIS może to być związane ze strategiami układu i nawigacji w aplikacjach GIS Web. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Wykład: Layout paska bocznego </viv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład koncentruje się na użyciu i dostosowaniu widżetów w aplikacji budowniczej.Widżety odgrywają kluczową rolę w definiowaniu funkcjonalności i układu aplikacji GIS. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> szczególny nacisk na widżet paska bocznego, który można zaprojektować i skonfigurować tak, aby pasowały do ​​potrzeb aplikacji.Ten widżet umożliwia interakcję użytkownika z mapą, zmianę lokalizacji i przeglądanie ukrytych okien.Gdy zagnieżdżono w innych widżetach, pasek boczny można zwinąć w górę lub w dół, aby ujawnić lub ukryć dodatkową funkcjonalność. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład dotyczy możliwości dodawania i dostosowywania dodatkowych widżetów, takich jak widżet legendy.Wykładowca wyjaśnia, w jaki sposób widżety można nakładać lub skalować zgodnie z preferencją użytkownika.Ponadto omówiono możliwość zmiany zakresu map za pomocą suwaka. </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykładowca omawia również dostosowywanie przycisków w aplikacji, w tym ich wygląd i interaktywność.Na przykład przyciski można zmodyfikować, aby się zapalić, gdy się unoszą, a ich kształty i ikony można zmienić dla spójności estetycznej. </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład kończy się na znaczeniu układu widżetu i potencjalnymi problemami, które mogą powstać, gdy jeden widget wejdzie w inny.Wykładowca sugeruje, że aplikacje są często projektowane, aby widżety ślizgały się z góry, aby uniknąć takich problemów.Omówiono opcję dodania wielu pasków bocznych do aplikacji, co pokazuje elastyczność aplikacji budowniczej. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Wykład: System siatki </iv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład omawia użycie widżetu siatki w systemie konstruktora doświadczeń, elastycznego narzędzia używanego do modyfikacji i modyfikacji iDostosuj układ i wygląd aplikacji GIS.Umożliwia różne opcje, w tym możliwość powielania, usuwania, dzielenia lub rozciągania widżetu, aby dopasować całą stronę internetową aplikacji. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> instruktor wspomina o użyciu symboli zastępczych w opcji układu.Symbol zastępczy to zasadniczo pojedyncza kafelka, którą można dodać w dowolnej formacji do siatki, umożliwiając dostosowanie umieszczenia widżetu w aplikacji.Jest to korzystne zarówno dla programisty, jak i użytkownika końcowego. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> wykład zagłębia się również w proces dodawania i konfigurowania innych widżetów do aplikacji, takich jak widżet mapy, legenderwidżet i widżet drukowania.W szczególności użytkownik ma możliwość zmiany nazwy tych widżetów dla wygody użytkownika końcowego.Wykład jest przykładem prostej analizy obejmującej umieszczenie punktu na mapie i poszukiwanie pobliskiej kolejki linowej, a następnie wykonanie zrzutu ekranu i wydrukowanie. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Wykład: Sekcja Layout </iv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład omawia użycie „sekcji”W ramach aplikacji Builder Experience w ArcGIS online.A „sekcja”to miejsce, które pozwala użytkownikom wstawiać różne widżety, tworząc w ten sposób interaktywne zakładki, które ułatwiają nawigację za pośrednictwem każdego kolejnego widoku.Każdy element sekcji odpowiada jednym widokowi. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład pokazuje, jak utworzyć w nim sekcję i widoki.Do okna aplikacji można dodać sekcję i może pomieścić wiele widoków.Użytkownicy mają kontrolę nad umieszczaniem i formatowaniem tych widoków, takich jak dodawanie granic czytelności, powielanie widoków, blokowanie ich lokalizacji lub całkowite usunięcie. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład stanowi przykład dodawania i konfigurowania widżetów do widoków sekcji.W takim przypadku dodano widżety map, listy i tekst dynamiczny (który odnosi się do atrybutów przechowywanych przez geometrię).Wykład prowadzi również do formatowania tych elementów w celu jasności i rozróżnienia. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykładowca podkreśla potrzebę zapewnienia funkcji nawigacji między widokami.Można to zrobić, dodając przyciski nawigacji obok sekcji, które można w pełni dostosowywać.Te przyciski można ustawić tak, aby wyświetlał niestandardowe widoki, zapewnić większą swobodę między przyciskami i uzasadnić tekst. </li>
+<li style = "font-size: 0,9EM; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład kończy się podkreślając korzyści wydajności opcji ładowania widoków tylko wtedy, gdy są one widoczne dla użytkownika.Jest to szczególnie przydatne, gdy istnieje wiele widoków, ponieważ pomaga aplikacji płynniej działać. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Wykład: układ sekcji-Zmiana nazwy sekcji i kolejności widoków </div>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Dostosowywanie interfejsu użytkownika: Wykład omówiono, w jaki sposób użytkownicy mogą dostosowywać swój panel nawigacyjny w ArcGIS Online.Obejmuje to zmianę nazwisk wymienionych w panelu i kolejność ich kolejności na podstawie preferencji użytkownika.Ten poziom dostosowywania może poprawić wrażenia użytkownika, ponieważ umożliwia użytkownikom uporządkowanie interfejsu zgodnie z ich indywidualnymi potrzebami. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykorzystanie widżetów: głośnik podkreślił użycie widżetów w aplikacjach GIS.W szczególności pokazali, jak używać widżetu do kopiowania i zmiany nazwy funkcji w kafelku.Ta funkcja upraszcza proces zmiany nazwy elementów i dodatkowo zwiększa możliwość dostosowania interfejsu użytkownika. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wyświetlanie danych geoprzestrzennych: wykład dotyczył również wyświetlania danych geoprzestrzennych w interfejsie użytkownika.Wspomniany prezenter pokazujący kamerę w elementach i korzystając z funkcji monitorowania, chociaż szczegóły nie zostały wyraźnie wyjaśnione.Sugeruje to potencjał integracji i wyświetlania różnych rodzajów danych geoprzestrzennych w platformie internetowej ArcGIS. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Wykład: układ przycisku </iv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład koncentruje się na zrozumieniu użycia przycisków w kontekście technologii GIS i ESRI.Głośnik omówił, jak dodawać i skonfigurować przyciski w aplikacji, w tym wybór ich wyglądu, ustawianie ich funkcjonalności (takich jak nawigacja na różnych stronach lub widokach, otwieranie linku URL lub wyzwalanie zrzutu ekranu) oraz modyfikowanie ich nazw i ikon. </li>
+<li style = "font-size: 0,9EM; text-align: lewy; margines: 0; wyściółka: 0;"> Jednym z kluczowych punktów była możliwość uczynienia aplikacji dynamiczną poprzez konfigurowanie przycisku do transportu przycisku w celu transportu w celu przeniesieniaUżytkownik do różnych stron lub widoków w aplikacji.Na przykład kliknięcie przycisku może przetransportować użytkownika na ósmą stronę aplikacji, a kliknięcie przycisku Home zwróci użytkownik na pierwszą stronę.Ta funkcjonalność zwiększa interaktywność i przyjazność użytkownika aplikacji. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Mówca omówił również zaawansowane opcje edycji przycisków.Obejmują one modyfikowanie tekstu, rozmiaru i koloru ikon, zmieniające tło przycisku, dodanie zdjęcia, zaokrąglanie przycisku i dodanie cieni.Te modyfikacje mogą dodatkowo zwiększyć estetyczną atrakcyjność i użyteczność aplikacji. </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Innym interesującym punktem była integracja zewnętrznych aplikacji, takich jak Survey123.Mówca wykazał, jak dodać link do ankiety z Survey123 w aplikacji, umożliwiając użytkownikom wypełnienie ankiety, gdy osiągną określony punkt w aplikacji. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wreszcie głośnik dotknął funkcjonalności innych przycisków, takich jak przycisk linku URL, przycisk zrzutu ekranu,i przycisk cookie.Przycisk linku URL kieruje użytkownika do zewnętrznej witryny, przycisk zrzut ekranu przechwytuje bieżący widok aplikacji, a przycisk plików cookie otwiera ustawienia plików cookie, zapewniając kompleksowe zrozumienie funkcji przycisków w aplikacji. </li> </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Wykład: Układ akordeonu </div>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład omawia użycie systemu akordeonowego do zarządzania widżetami w aplikacji GIS przy użyciu ESRI#39;Builder doświadczenia.Ten system umożliwia dostosowanie prezentacji widżetu z różnymi szablonami, umożliwiając elastyczny i przyjazny dla użytkownika interfejs. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wybór i dostosowywanie szablonów widżetów: System akordeonu pozwala na wybór i dostosowywanie widżetów &#39;wyglądać i czuć.Opcje obejmują zmianę stylu szablonu, dodawanie obrazów i zmianę kolejności wyświetlania.Narzędzie pędzla umożliwia przełączanie między szablonami. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Ustawienia kontekstowe i interakcja użytkownika: System akordeonu pozwala również na ustawienia kontekstowe, w których można rozszerzyć jeden aspekt (można rozszerzyć jeden aspekt (lub opracowane &#39;) przez użytkownika, podczas gdy reszta &#39; curl &#39;lub zamknij.Wiele aspektów można również rozszerzyć jednocześnie.Ten system umożliwia również użytkownikom kontrolowanie rozszerzenia i skurczu wszystkich elementów w akordeonie. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Opcje szczegółowych dostosowywania: System oferuje obszerne opcje dostosowywania poszczególnych płytek, w tym wybór kolorów dla różnych stanów (rozwiniętylub zwinięte), ustawienia graniczne, ustawienia wyściółki (odległość między tekstem/obrazem i obramowaniem płytek) oraz projekt wnętrz (kolor ikon i tekst, projektowanie rozszerzeń i przycisków skurczu).Tam jest również opcja wyboru lokalizacji przycisku rozszerzenia. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Ustawienie stylu standardowego: System akordeonu umożliwia ustawienie standardowego stylu dla widżetu, zapewniając spójny wygląd i odczuciaw aplikacji.Obejmuje to schematy kolorów, ustawienia graniczne i inne aspekty projektowe. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Dostosowywanie panelu: Omówioną cechą ostateczną jest panel, który umożliwia zmianę wnętrza płytki, w tym wypełnienie kolorówi dodanie ramki.Zmiany te dotyczą jednocześnie wszystkich poszczególnych płytek. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> System akordeonu zapewnia solidny zestaw narzędzi do zarządzania widżetami, ulepszanie interakcji użytkownika i dostosowywania interfejsu dostosowywania interfejsu i dostosowywania interfejsuW aplikacjach GIS zbudowanych z konstruktorem doświadczeń ESRI. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Wykład: rozmiar-pozycja </iv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0,9EM; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład omawia dostosowywanie rozmiarów widżetów i pozycji w aplikacji konstruktora doświadczeń, kluczowego elementu ESRIArcGis Platform. </li>
+<li style = "font-size: 0,9EM; text-align: lewy; margines: 0; wyściółka: 0;"> Lokalizacja początku układu współrzędnych zmienia się wraz z przeniesieniem widżetu.Ma to kluczowe znaczenie, ponieważ wpływa na sposób wyświetlania i interakcji widżetu. </li>
+<li style = "font-size: 0,9EM; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład podkreśla również możliwość konwersji wartości z wartości procentowych na piksele w oparciu o długość aplikacji i#39;i szerokość.Ta konwersja jest znacząca przy projektowaniu aplikacji dla wielu urządzeń, ponieważ pozwala na skalowalność z rozdzielczością ekranu. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Film wprowadził koncepcję osadzania widżetów w innych komponentach, takich jak kolumny i dostosowywanie ich atrybutów.Na przykład widżet można skonfigurować do rozciągania, aby dopasować go do pojemnika lub do utrzymania niestandardowego rozmiaru. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wreszcie zbadano koncepcję podziału panelu na mniejsze kolumny.Pozwala to na bardziej elastyczną kontrolę nad szerokością widżetu i pozycjonowania w panelu.Wykład dotyka również opcji wyrównania widżetów w stosunku do panelu i utrzymania współczynników kształtu. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1em; font-Weight: Bold;"> Rozdział Sekcja 4-Mapa-Wprowadzenie </iv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+<br>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Wykład: mapa </iv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład bada różne funkcje aplikacji konstruktora doświadczeń na platformie ESRI, koncentrując się przede wszystkim na użyciu użyciaWidżet mapy internetowej. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Widżet mapy internetowej umożliwia użytkownikom dodawanie danych i interakcję z mapami na różne sposoby, takie jak powiększenie, nawigacja, pomiar, pomiarodległości, zmiana map podstawowych i wyświetlanie warstw.Widżet można dostosować, aby pokazać pożądany widok dla użytkowników końcowych. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Możliwe jest tworzenie zakładek dla określonych widoków i zmian na mapie internetowej.Może to być przydatne narzędzie, ale jeśli zostanie zapomniane, może prowadzić do niepożądanych wyników dla użytkowników końcowych. </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład podkreśla znaczenie skutecznego zarządzania oknami wyskakującymi.Chociaż mogą one dostarczyć przydatnych informacji podczas interakcji z mapą, można je również wyłączyć w razie potrzeby.Zamiast tego można tworzyć pływające okna za pomocą innych widżetów. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> kontroler widżetów jest wprowadzany jako narzędzie do przechowywania innych widżetów i ma kluczowe znaczenie dla wyświetlania wyskakującego okna okna.Kontroler Widżetów pozwala również na wybór i wskazanie określonych funkcji mapy. </li>
+<li style = "font-size: 0,9EM; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład omawia kompatybilność aplikacji z urządzeniami mobilnymi i tabletami.Uwzględniono konkretną funkcję, aby wyłączyć funkcję powiększania, aby zapobiec niepożądanym efektom podczas przewijania. </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład kończy się podkreślając znaczenie funkcji zapytania po stronie klienta.Ta funkcja zwiększa wydajność aplikacji i zapytają zapytania, dzięki czemu jest bardzo korzystna, gdy wielu użytkowników korzysta z aplikacji jednocześnie. </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wspomniany potencjalny spadek jest taki, że początkowe obciążenie mapy może potrwać dłużej, gdy funkcja zapytania po stronie klienta może potrwaćjest włączony. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Wykład: mapa-uzupełnienie-Trigger </iv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0,9EM; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład koncentruje się przede wszystkim na konfiguracji wyzwalaczy i działań w zastosowaniu budowniczego ESRI Technologies.Wystąpiły konkretne wyróżnienia: </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> nacisk na znaczenie nazywania poszczególnych elementów w celu łatwiejszej identyfikacji podczas tworzenia spustu. </li> </li> </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Objaśnienie funkcjonalności widżetów, szczególnie w jaki sposób mogą działać jak wyzwalacze.W przykładzie lista widżetów została skonfigurowana do działania jako spust, wysyłając sygnały do ​​monitorowania określonych działań na mapie. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład pokazał, jak skonfigurować działanie wiadomości, komunikat działania, który jest aktywowany podczas inicjowania spustu.Przykład obejmował wybór zatrzymania narciarstwa z listy, który wywołał mapę, aby powiększyć wybraną lokalizację. </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład przeszedł do bardziej złożonego scenariusza obejmującego wiele wyzwalaczy i działań.Klikanie nachylenia narciarstwa wywołało dwa działania: mapa powiększona do obszaru narciarstwa i aktywowała efekt flash, aby podkreślić powiązane doliny. </li>
+<li style = "font-size: 0,9EM; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład omówił również dodanie akcji filtra do udoskonalania operacji mapy.Filtr pozwolił na wyświetlenie tylko określonych zboczy narciarskich na mapie na podstawie określonych warunków, takich jak długość nachylenia. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wreszcie wykład wyjaśnił, jak zsynchronizować dwie mapy, mapę a i mapę b, dzięki czemu zmienia się wZakres jednej mapy zastanowiłby się na drugiej.Osiągnięto to poprzez konfigurację obu map do działania jako wyzwalacze i reagowanie na działania zainicjowane przez drugą mapę. </li>
+<li style = "font-size: 0,9EM; text-align: lewy; margines: 0; Padding: 0;"> Podsumowując, wykład dostarczył praktyczne przykłady konfigurowania i wykorzystywania wyzwalaczy i działań w zastosowaniu ESRI dla konstruktora doświadczeń ESRI, podkreślając możliwości tej funkcji w tworzeniu interaktywnych i responsywnych map. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile -header" style = "font -size: 1.1EM; font -Weight: Bold;"> wykład: mapa - uzupełnia się - relacje - a11y </iv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład koncentruje się przede wszystkim na zaawansowanych funkcjach dostarczanych przez widżet mapy w GIS, szczególnie na obsłudze relacji danych relacji danychW mapach internetowych.Omawia, w jaki sposób jedna dolina może mieć relacje z wieloma linonami lub zboczami.Te relacje można zbadać i zbadać za pomocą tabeli atrybutów.Na przykład w dolinie Orel ma związek z pięcioma kolejkami lin, a dolina Les Minres jest związana z trzema zboczami narciarstwem. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład omawia także funkcję mapy w aplikacji konstruktora doświadczeń.Podkreśla znaczenie stylu mapy, jej pozycji na panelu i potencjału do nakładania się widżetów.Zauważa, że ​​widżet mapy można przenosić ze stałego panelu, gdy niektóre funkcje są wyłączone.Jednak po włączeniu niektóre widżety mogą nakładać się na inne, wymagające odrodzenia widżetu nad innymi, aby tego uniknąć.Kolejność widżetów może być automatycznie ustawiona przez funkcjonalność, co jest przydatne podczas przekazywania poszczególnych okien w opublikowanej aplikacji. </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wreszcie wykład szczegółowo opisuje relacje w aplikacji budowniczej.Po określeniu źródła mapy dostępne są narzędzia do przeglądania i edytowania relacji.Dodatkowo dane mogą być wyeksportowane, a przyciski można wyłączyć.Jeśli jednak istnieje duża ilość danych, wyłączenie danych z aplikacji może być żmudne, ponieważ należy to zrobić dla każdego elementu osobno.Wykład pokazuje, jak pobierać dane, wybrać określone relacje i przeglądać je w tabeli atrybutów. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1em; font-Weight: Bold;"> Wykład: a11y-suplement </viv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład omawia funkcjonalność widżetów w kontekście ArcGIS Online i WebMap.Widżety są interaktywnymi elementami, które ulepszają wrażenia użytkownika na mapie, oferując dodatkowe funkcje i narzędzia. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> głośnik podkreśla zarządzanie dostępnością widżetów w interfejsie WebMap.Po wyłączeniu automatycznej tabeli, widżety nie pojawią się automatycznie ani nie poruszają się poniżej stałego panelu.Jest to określane jako kwestia wyłączania dostępności. </li>
+<li style = "font-size: 0.9em; text-align: left; margines: 0; wyściółka: 0;"> Aplikacja została zaprojektowana do zrozumienia i wykonywania preferencji użytkownika, jak wskazano w decyzjach użytkownikaWłącz lub wyłącz niektóre funkcje, takie jak widżety na poszczególnych stałych panelach. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Rozdział Sekcja 5-Grupowanie warstwy mapy internetowej: warstwy map, widoczność ekskluzywna, zakładki </viv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+<br>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Wykład: mapy warstwy </iv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład omawia funkcjonalność narzędzia Widgetz w zarządzaniu warstwami map w kontekście GIS.Centralne punkty tego wykładu koncentrują się na: </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Widgetz's zdolność do wyświetlania warstw obecnych na mapie internetowej i dostarczania szczegółów warstwy prowadzących do aKarta portalu opisująca warstwę.Użytkownicy mogą również pobierać te warstwy, zwiększając dostępność danych. </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Narzędzie pozwala na interaktywne obsługę warstw mapy, w tym możliwość dostosowania widoczności warstw.Ta funkcja jest szczególnie przydatna w dużych korporacjach, w których niektóre warstwy mogą nie być regularnie aktualizowane lub muszą być ukryte przed określonymi użytkownikami.Pomimo odłączonej warstwy od widoczności, pozostaje ona obecna na mapie internetowej. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Widgetz zapewnia opcje dostosowywania, takie jak zmiana kolorów elementów i dostosowanie organizacji drzewa warstwy w celu łatwiejszego nawigacji nawigacji.Widoczność poszczególnych warstw można włączyć lub wyłączyć, a warstwy można usunąć z grup, aby istnieć niezależnie. </li>
+<li style = "font-size: 0,9EM; text-align: lewy; margines: 0; wyściółka: 0;"> Dodatkowe funkcje obejmują dostosowanie rozmiaru warstwy, modyfikowanie przezroczystości warstwy i dostęp do szczegółów warstwy.Narzędzie obsługuje również kontrolę widoczności etykiety warstw i oferuje możliwość wyświetlania legend warstw. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Wykład: Warstwy mapy-Zarządzanie widoczności za pomocą grup </iv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład koncentruje się na konfigurowaniu widżetu warstw mapy w aplikacji za pomocą platformy internetowej ArcGIS.Ten widżet umożliwia kontrolę widoczności i dostępu do różnych warstw na podstawie poziomów udostępniania. </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Prezenter zademonstrował proces za pomocą dwóch grup: grupa A reprezentująca zasoby doliny Courchevel i grupy B reprezentującej LES LESZasoby menurei.Każda grupa reprezentuje odrębne źródło danych i można je kontrolować niezależnie w ramach tej samej aplikacji. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład ilustruje również, w jaki sposób można dostosować dostęp użytkownika.Użytkownik należący do grupy A i grupy B może zobaczyć wszystkie zasoby.Jeśli jednak dostęp użytkownika do grupy B zostanie odwołany, zobaczą etykietę Grupy B bez dostępu do jej warstw.Aby uniemożliwić użytkownikowi zauważenie istnienia niedostępnych warstw, grupa można usunąć z WebMapa w aplikacji. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład zakończył się zrozumieniem, jak korzystać z widżetu map w ArcGIS w celu zarządzania zasobami i ustanowienia zasobów i ustalania zasobów i ustanowieniaRóżne poziomy udostępniania i widoczności w oparciu o role użytkowników i prawa dostępu. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Wykład: wiele widżetów warstwy mapy z dostosowanym dostępem do warstw </viv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0,9EM; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład omówił użycie widżetów w grupowaniu warstw w GIS, szczególnie w różnych obszarach geograficznych lub dolinach.Widżety są dostosowane do wyświetlania określonych warstw związanych z każdą doliną. </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład pokazał, jak tworzyć i dostosowywać widżety dla każdego obszaru geograficznego, w tym przypadku doliny.Te widżety pokazują tylko warstwy istotne dla konkretnej doliny. </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Widżety są następnie kopiowane dla każdej doliny (w tym przypadku cztery razy) i warstwy dla każdegoNowy widżet jest odpowiednio przypisany.Na przykład dolina Meribel miałaby swój własny widżet ze specyficznymi warstwami. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Po utworzeniu i przypisaniu widżetów są one grupowane za pomocą kontrolera widżetu.Ułatwia to łatwe zarządzanie i działanie widżetów.Widżety są ręcznie przeciągane do kontrolera widżetu. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykładowca omówił również dostosowanie wyglądu widżetu, w tym nazwy i ikony.Wspomniano, że można dodać ikony niestandardowe, aby pasowały do ​​konkretnej doliny, jaką reprezentuje każdy widżet. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wreszcie, na karcie styl, ustawiana jest funkcja szerokości, umożliwiając dopasowanie rozciągania widżetu.pożądany rozmiar wyświetlacza. </li>
+<li style = "font-size: 0,9EM; text-align: lewy; margines: 0; wyściółka: 0;"> Podsumowując, wykład koncentrował się na wykorzystaniu widżetów i kontrolera widget w GIS w celu grupowania warstw i zarządzania warstwami i zarządzaniem warstwami i zarządzaniem warstwami i zarządzaniem warstwami i zarządzaniem warstwami i zarządzaniem warstwamiDla różnych obszarów geograficznych dostosowywanie wyświetlania i funkcjonalności dla określonych potrzeb. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> wykład: zakładka-jako narzędzie do grupowania warstw </viv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład obejmuje funkcjonalność kart i zakładek w aplikacjach mapowania sieci, szczególnie w odniesieniu do widoczności i grupowaniawarstw.Wyjaśnia, jak tworzyć i zarządzać tymi zakładkami i zakładkami oraz jak używać ich do kontrolowania, które warstwy są wyświetlane na mapie w danym momencie. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Kluczową funkcją jest użycie zakładek do generowania rysunków na mapie.Rysunki te mogą być stale widoczne na różnych zakładkach lub ograniczone do widoczności tylko w zakładce, w której zostały utworzone. Jest to kontrolowane przez użytkownika podczas tworzenia zakładki. </li> </li> </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Kolejnym ważnym punktem jest możliwość umożliwienia użytkownikom tworzenia własnych zakładek.Należy jednak zauważyć, że widoczność istniejących zakładek na mapie internetowej można włączyć i wyłączać. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład stanowi również praktyczny przykład tych funkcji, pokazując, jak tworzyć potencjalne lokalizacje nowych wyciągów narciarskichmapa, używając rysunków i zakładek.Proces ten obejmuje manipulację widocznością warstwy, narzędzia do rysowania i tworzenie kart do wyświetlania określonych, zakładek mapy. </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wreszcie wykład podkreśla znaczenie poziomów powiększenia przy tworzeniu zakładek, aby zapobiec skakaniu na#39;Efekt &#39;między różnymi skalami podczas przełączania między zakładkami.Zauważa również, że ustawienia widoczności poszczególnych warstw nie są przestrzegane przez zakładki;Każda karta wyświetli tylko warstwy, które zostały specjalnie ustawione, aby były w niej widoczne. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Wykład: Warstwy mapy-wyłączna widoczność </iv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0,9EM; text-align: lewy; margines: 0; wyściółka: 0;"> Wprowadzono koncepcję wyłącznej widoczności w technologiach ESRI.Ekskluzywna widoczność pozwala użytkownikom przełączać się między różnymi warstwami na mapie, przy czym nie wybrane warstwy automatycznie się wyłączają.Ta funkcja nie dotyczy bezpośrednio widżetu, ale jest przez nią używana. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Zastosowanie wyłącznej widoczności nie zależy od tego, w jaki sposób zapisywane są konstruktor doświadczeń lub mapa internetowa.Kontroluje przede wszystkim warstwy widoczne lub ukryte na mapie.Na przykład, jeśli użytkownik nie chce, aby niektóre elementy (takie jak dwie pierwsze doliny) były widoczne, może odpowiednio napisać mapę internetową, a po powrocie do konstruktora doświadczeń, zauważą, że te elementy są wyłączone. </li> </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Proces umożliwiający widoczność wyłącznej obejmuje wybranie jednej z grup na mapie, przejście do karty właściwości,i aktywowanie funkcji na dole.Po aktywacji wybrana grupa (na przykład dolina Courchevel) nieznacznie zmienia jej charakter, a użytkownik może teraz przełączać się między warstwami, podczas gdy pozostałe są automatycznie wyłączone. </li>
+<li style = "font-size: 0,9EM; text-align: lewy; margines: 0; wyściółka: 0;"> wykład również przeszedł przez proces grupowania wszystkich dolin i stosowania wyłącznej widoczności.Po zapisaniu mapy widżet w aplikacji odzwierciedla zmianę, umożliwiając użytkownikom swobodne poruszanie się między poszczególnymi dolinami.Jednak jednym ograniczeniem wyłącznej widoczności jest to, że ogranicza jednoczesną widoczność wielu grup. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Rozdział Rozdział 6-Edycja danych </iv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+<br>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Wykład: Tworzenie nowej warstwy w ArcGis Online </viv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład obejmuje proces tworzenia nowej warstwy w środowisku online ArcGIS, w szczególności warstwę związaną z zaprojektowanąZachwyty narciarskie.Warstwa jest tworzona przy użyciu wcześniejszych opublikowanych struktur danych i tabeli, co upraszcza proces tworzenia. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wartości geometrii są opcjonalne dla nowej warstwy.Wartości te są niezbędne do analizy przestrzennej w GIS.Warstwę może być również obsługiwana przez usługę GPS, ale ta opcja nie została wybrana w wykładzie. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Po utworzeniu warstwy można wyświetlić tabelę atrybutów, która jest początkowo pusta.Warstwę można następnie dodać do mapy internetowej w celu dalszego wykorzystania i wizualizacji.Mapę internetową można zapisać na przyszłość. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład kończy się wzmianką o przejściu do wydania widżetu, co sugeruje dodanie dalszej dostosowywania i funkcjonalności można dodaćdo nowo utworzonej warstwy. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Wykład: edycja </iv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład obejmuje proces dodawania i edytowania warstwy w mapie internetowej za pomocą widżetu edycji w konstruktorze doświadczeńAplikacja. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Ustawienia warstwy należy skonfigurować, aby umożliwić edycję.Obejmuje to włączenie dodania nowych obiektów, usunięcie lub aktualizację istniejących obiektów oraz opcje edytowania tylko atrybutów lub zarówno atrybutów i geometrii. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Ustawienia można również skonfigurować, aby umożliwić użytkownikom widzenie tylko obiektów, które mają, i włączyć nie--Zarejestrowani użytkownicy do tworzenia nowych obiektów. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Po zapisaniu ustawień warstwy aplikacja może zostać odświeżona, a narysowane nowe obiekty nie uruchamiają żadnegoKomunikaty o błędach. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Proces pozwala również na wprowadzenie określonych parametrów dla obiektów i zmian w atrybutach obiektów:</li>
+<li style = "font-size: 0.9em; text-align: lewy; margin: 0; wyściółka: 0;"> Widżet można ustawić, aby umożliwić edycję tylko atrybutów lub interakcję z mapą i edytować tabelę atrybutów. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Widżet mapy do edytowania musi być określony, a warstwy, które użytkownik będzie w stanie modyfikować, muszą modyfikować, muszą modyfikowaćWybierz także. </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład obejmuje również dwie kluczowe cechy: geometria przewodnika i zacieśnienie obiektu: </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; Wyściółka: 0;"> Główstwo przewodnika pomaga w rysowaniu obiektów, umożliwiając rysowanie w linii prostej, rysowanie obiektów prostopadłych do każdegoinne lub rysowanie obiektów równoległych. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Zaostrzenie obiektu, z drugiej strony, jest funkcją, która umożliwia narysowanie obiektów blisko siebie.Jednak po włączeniu tych funkcji nie mogą być wyłączone przez użytkownika. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Inne znaczące funkcje obejmują: </li>
+<li style = "font-size: 0.9em; text-align: lewe; margin: 0; wyściółka: 0;"> Opcja wprowadzenia wartości z klawiatury podczas rysowania obiektu. </li> </li> </li> </li> </li> </li> </li> </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> możliwość wyboru obiektów poprzez wprowadzanie ich nazw. </li> </li> </li>
+<li style = "font-size: 0.9em; text-align: left; margin: 0; wyściółka: 0;"> przepis edytowania danych na podstawie relacji. </li> </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wyświetlanie wierzchołków podczas edycji dla precyzyjnej modyfikacji obiektów. </li> </li> </li> </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Wykład: Edycja atrybutów-Tabela </iv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Widoczność warstw w aplikacji opiera się na elementach, które są wyłączone podczas zapisywania mapy internetowej, a nie włączonejKtóre warstwy są aktywne podczas publikowania aplikacji Builder Experience.Dotyczy to zarówno istniejących, jak i nowo utworzonych warstw, takich jak warstwa linii linowych. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> nowe pola danych można dodać do istniejącej tabeli atrybutów na karcie danych.Te dodatkowe kolumny powinny zostać zweryfikowane na mapie internetowej, a kolejność ich wyświetlacza można dostosować w razie potrzeby.Wszystkie zmiany powinny zostać zapisane. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Widżet tabeli w budowniczym doświadczenia pozwala na konfigurację tabeli atrybutów.Obejmuje to możliwość edytowania nazw tabel, kolejność elementów i możliwość włączenia edycji dla określonych kolumn.Kolumny nie-edytne można wybrać, a szerokość kolumny można dostosować zgodnie z wymaganiami. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Widżet tabeli zapewnia również możliwość dostosowania wyglądu nagłówka tabeli, ustawiania parametrów wyszukiwania i włączania i włączania i włączania sięWybór pojedynczych lub wielu rekordów.Można dołączyć przycisk odświeżania, a także przycisk do trwałego usunięcia warstwy. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Widżet tabeli oferuje dwa style tabeli atrybutów, albo przełączanie między tabelami lub ustawienie listy rozwijanej listy rozwijanejAby wskazać, która tabela jest obecnie widoczna. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Widżet tabeli pozwala na edycję danych związanych z określoną warstwą (na przykład linia linowa).Należy zauważyć, że dane są automatycznie zapisywane po wejściu i nie wymagają dodatkowej zgody.Widżet edycji można usunąć przy jednoczesnym zachowaniu możliwości edytowania danych. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Wykład: Edycja atrybutów-mapa </iv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład omawia użycie tabeli Widgetza jako interaktywnego narzędzia z mapą.Podkreśla znaczenie sekcji i pasa nawigacyjnego, które umożliwiają przełączanie między widokami, oszczędzając w ten sposób miejsce w aplikacji.Zauważa jednak, że pasa nawigacji nie można użyć między dwoma widokami w sekcji. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wprowadza koncepcję użycia tabeli widżetu do interaktywnego włączania lub wyłączania warstw widocznych na amapa.Ta funkcja zapewnia elastyczność w kontrolowaniu widoczności różnych warstw. </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład podkreśla użycie filtrowania przez zakres mapy, który można domyślnie włączyć.Ta funkcja pozwala użytkownikom filtrować dane na podstawie bieżącego widoku mapy. </li>
+<li style = "font-size: 0,9EM; text-align: lewy; margines: 0; wyściółka: 0;"> Omawia także brak zdolności rysowania obiektów w drugim panelu i trudność zorganizowania pól na polach wwidok.Jednak wykład sugeruje, że użytkownicy mogą ręcznie przenosić pola i zapisać swoje aranżacje w widoku mapy. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Istnieje szczegółowe wyjaśnienie na temat dostosowywania lokalizacji kolumn w warstwach.Podkreśla się jednak, że tę konfigurację można wykonać tylko w widoku mapy, a nie w widoku drugiego panelu. </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład kończy się obejściem do organizowania kolumn w żądanej kolejności.Obejmuje to korzystanie z okna Mapa klasycznego przeglądarki, starszej wersji aplikacji, aby ustawić kolejność kolumny w sekcji konfiguracji okna wyskakującego.Zmiany można następnie zapisać i odzwierciedlić we aplikacji Builder Experience. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Wykład: profil wysokości </iv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład omawia użycie narzędzia o nazwie Widgetz w aplikacjach GIS, które pozwala użytkownikom rysować profile na aokreślona mapa.Profile narysowane z Widgetz tworzą wykres, odzwierciedlając wyciągniętą linię na mapie i są w stanie odczytać aktualne wysokości z usługi.Narzędzie oferuje możliwość modyfikacji różnych parametrów z wykresu, w tym kierunku, jednostek, opcji eksportowania i innych. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Narzędzie Widgetz zapewnia również funkcję wymuszonego selekcji.Oznacza to, że po uruchomieniu aplikacji można ją ustawić, wskazując obiekt na istniejącej mapie lub rysując nowy profil.Narzędzie dodatkowo oferuje opcje dostosowywania, takie jak dodawanie tytułów i legend do wykresu, zmiana stylu, grubości i koloru rysowanego profilu oraz zarządzanie wyświetlonymi informacjami statystycznymi. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład wspomina również o interesującej funkcjonalności narzędzia Widgetz, która pozwala na interakcję z innymi obiektami.Na przykład, jeśli zaprojektowana kolejka linowa zakłóca określoną odległość z inną kolejką linową, informacje te można wyświetlić na wykresie.Ta funkcja wykrywania i wyświetlania skrzyżowań może dotyczyć różnych typów obiektów, a nie tylko obiektów liniowych. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Podsumowanie narzędzie Widgetz oferuje zakres funkcji do rysowania i dostosowywania profili na mapie GIS, w tym mapie GIS, w tym mapa GIS, w tym mapa GIS, w tymWysokości odczytu z usługi, modyfikowanie parametrów wykresu, wymuszanie wyboru po uruchomieniu aplikacji i wykrywanie przecięć obiektów. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Rozdział Sekcja 7-Dane-Widżety napędzane </iv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+<br>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Wykład: Publikowanie danych z ArcGis Pro-harmonogram </viv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0,9EM; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład przede wszystkim omawia proces formatowania warstw, aby zapewnić widoczność danych czasowych w osi czasu w doświadczeniu w doświadczeniuAplikacja konstruktora.W tym procesie użytkownicy muszą przejść do właściwości warstwy i wybrać opcję, umożliwiając im zidentyfikowanie pola tabeli atrybutów odpowiedzialnych za czas podróży.Użytkownicy mogą również ustawić odpowiednią strefę czasową. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład wyjaśnia, że ​​odpowiednio sformatowane warstwy można opublikować w ArcGis Online.Obejmuje to przejście do karty i rozpoczęcie publikacji nowej usługi.Użytkownicy mogą zweryfikować konfigurację na karcie konfiguracji i upewnić się, że wybrana jest prawidłowa strefa czasowa. </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Po udanej publikacji danych użytkownicy mogą przeglądać dane w wyznaczonej strefie czasowej w portalu.Dane można następnie dodać do mapy internetowej.Jednak wszystkie trzy daty pozostają obecne ze względu na ograniczenia ustalone na osi czasu na mapie internetowej. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Gdy warstwa jest na mapie internetowej, użytkownicy mogą go zapisać i zacząć używać widżetu osi czasu.Ten widżet pomaga w wizualizacji i zarządzaniu danymi czasowymi na mapie. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Wykład: Oś czasu </iv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład omawia funkcjonalność i dostosowywanie widżetu osi czasu w GIS i jego zastosowaniu w badaniu danych związanych z czasem.. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Widżet osi czasu umożliwia użytkownikom manipulowanie danymi związanymi z czasem.Można go dodać do warstwy GIS zawierającej dane czasowe lub użyć do interakcji MAP.Jego wygląd można dostosować zgodnie z preferencjami użytkownika, w tym kolor i styl. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Widżet można ustawić do automatycznie aktywowania po uruchomieniu konkretnej strony.Może również zawierać przycisk odtwarzania, który należy włączyć w razie potrzeby. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Widżet pozwala na filtrowanie w czasie, umożliwiając wyświetlanie lub filtrowanie danych, gdy użytkownicy przenoszą suwak osi czasu.Formatowanie osi czasu widżetu można dostosować w oparciu o dni, lata, miesiące, a nawet sekundy. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Umożliwia użytkownikom kontrolowanie prędkości poszczególnych zasobów i powiększenie harmonogramu.Filtrowanie w czasie można również wyłączyć. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Użytkownicy mogą wybrać poszczególne warstwy zamiast wskazywać całą mapę internetową, która pozwala na modyfikację czasu.Wszystkie warstwy można wybrać w jednym widżecie. </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Widżet osi czasu może wyświetlać dane na różne sposoby, takie jak pojedynczy punkt, zasięg lub rosnącyLinia, która w czasie może zilustrować pełny obraz danych.Szybkość, z jaką postępy są również kontrolowane. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Widżet osi czasu może być używany w aplikacji konstruktora doświadczeń do analizy danych czasowych.Całkowity czas trwania danych można podzielić na równe odstępy, ułatwiając interakcję użytkownika. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Wykład: List </iv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład omawia użycie listy Widgetza w aplikacjach GIS.Widżet oferuje kilka opcji dostosowywania, takich jak zmiana stylów dostarczanych przez aplikację Builder Waolet, modyfikowanie poszczególnych elementów listy i użycie tekstu dynamicznego do wyświetlania wartości atrybutów ze źródła danych. </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Podkreśla koncepcję refleksji &#39;, stwierdzając, że zmiany wprowadzone na jedną płytkę (takie jak usunięcie lub modyfikacja widżetu) zostanie automatycznie odzwierciedlone na wszystkich innych kafelkach aplikacji.Obejmuje to możliwość dodawania tekstu dynamicznego, aby wyświetlano wartości atrybutów ze źródła danych, podobnie jak nazwy dolin. </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład obejmuje również możliwości edycji widżetu, w tym możliwość zmiany układu i blokowania rozmiarudla spójności między urządzeniami.Dostępne są również inne funkcje, takie jak wyszukiwanie, sortowanie, filtr, odświeżenie, śledzenie wyborów i wyświetlanie całkowitego wyboru. </li>
+<li style = "font-size: 0,9em; text-align: left; margines: 0; wyściółka: 0;"> głośnik wprowadza koncepcję &#39; State &#39;, który umożliwia dostosowanie wyglądu wyglądukafelka po wyborze, najechaniu lub stanu domyślnym.Można to użyć do podkreślenia wybranego elementu lub zmiany wyglądu płytki po kliknięciu. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Kluczową częścią wykładu jest użycie funkcji stanu do przejścia na inną stronę aplikacji.Głośnik pokazuje, jak użyć zdjęcia, aby uruchomić przejście na inną stronę i ostrzega przed potencjalnym związanym z tym ryzykiem, na przykład tylko o dokonaniu wyboru, jeśli stan zostanie kliknięty, a nie na zdjęcie. </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład kończy się dyskusją na temat filtrowania danych za pomocą struktury framework.Mówca ostrzega przed nadużywaniem tej funkcji, ponieważ może obciążyć aplikację.Jednak przy starannym planowaniu można go użyć do filtrowania danych na wielu stronach, co powoduje bardziej interaktywne wrażenia użytkownika. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Wykład: lista-Trigger-Actions </iv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład omawia konfigurację wyzwalaczy i działań w środowisku GIS, szczególnie używając widżetów na stronie internetowej. </li>
+<li style = "font-size: 0,9EM; text-align: lewy; margines: 0; wyściółka: 0;"> Nazwanie poszczególnych elementów lub widżetów ma kluczowe znaczenie dla łatwej nawigacji i identyfikacji, szczególnie podczas pracy z wieloma mapami i mapami iwidżety.Na przykład mapa została przemianowana na „mapę Alp”;Aby ułatwić identyfikację. </li>
+<li style = "font-size: 0,9EM; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład wyjaśnia, jak skonfigurować zależność czynności spustu między różnymi widżetami.W danym przykładzie kliknięcie elementu na widżecie listy działa jako spust, który następnie tworzy akcję na widżecie mapy (podkreślając określone nachylenie narciarskie na „mapie Alp”). </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Proces konfigurowania relacji spust-akcji obejmuje wybór typu akcji (w tym przypadku „komunikat; komunikat„ komunikat ”Działanie „), wybieranie wyzwalacza (widżet listy), a następnie konfiguracja odpowiedzi na widżecie docelowym (mapa).Przykładową akcją jest zbliżanie się do wybranego nachylenia narciarstwa. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> wykładowca omawia również dodanie mapy flash & quot;Działanie, które podkreśla określoną dolinę, gdy z listy jest wybierane z listy.
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład wyjaśnia, jak używać tabel atrybutów do powiązania określonych elementów mapy (np. Stopy narciarskie) z stokami narciarskimi) zPowiązane dane (np. ID Valley).To powiązanie pozwala na bardziej zaawansowane działania, takie jak wyświetlanie tylko nachyleń narciarskich dłużej niż określona długość. </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wreszcie wykład wprowadza koncepcję synchronizacji między dwiema mapami lub etapami.Oznacza to, że działania na jednej mapie (np. Zmiana powiększania lub zakresu) są odzwierciedlone na drugiej mapie i odwrotnie.Wymaga to skonfigurowania wyzwalaczy i działań na mapach lub etapach. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Wykład: Filter-Filter </iv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład omówiono tworzenie i konfigurowanie filtra widżetu dla danych nachylenia.Filtr można ustawić tak, aby automatycznie aktywuje się po uruchomieniu aplikacji i można go łatwo dostosować do wyświetlania określonych poziomów nachylenia narciarstwa, takich jak czarne lub czerwone zbocza.Odbywa się to poprzez pisząc wyrażenia SQL i dostosowując klauzule filtra. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> instruktor zasugerował, że widżet filtra można ulepszyć, dając użytkownikom możliwość wyboru unikalnych wartości samych.Ta zmiana pozwala użytkownikom wybrać określony poziom nachylenia narciarskiego, zwiększając funkcjonalność i użyteczność aplikacji.Wyświetlacz filtra można również dostosować, z opcjami takimi jak widok płytek dla lepszej interaktywności użytkownika. </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład podkreślił również, w jaki sposób filtry mogą się ze sobą oddziaływać.Kolejne filtr można ustawić w celu odniesienia się do wyborów dokonanych w poprzednim filtrze.Na przykład, jeśli użytkownik wybierze określony poziom nachylenia narciarstwa, następny filtr można ustawić tak, aby wyświetlały stoki narciarskie pasujące do tego poziomu.Filtr można również regulować, aby pokazać stoki narciarskie znajdujące się w wybranej dolinie.Jednak kolejność wyboru filtra ma znaczenie, ponieważ później filtry wpływają tylko na poprzednie. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Wykład: filtr-nowa grupa </iv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Widżet filtra w ArcGis Online pozwala użytkownikom tworzyć grupy połączonych warstw.Może to ułatwić skoncentrowane filtrowanie na podstawie określonych kryteriów, takich jak nazwy cech geograficznych (np. Doliny). </li>
+<li style = "font-size: 0,9EM; text-align: lewy; margines: 0; wyściółka: 0;"> Wyrażenie SQL w widżecie filtra można użyć do zastosowania pojedynczego filtra na wiele warstw.Na przykład użytkownicy mogą filtrować wszystkie warstwy na podstawie nazwisk narciarskich w określonej dolinie. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Funkcja zawalenia pozwala na bardziej usprawnioną przestrzeń roboczą poprzez ukrywanie nieaktywnych elementów.Może to być szczególnie przydatne podczas pracy z wieloma warunkami lub filtrami. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Widżet filtra można dostosować, aby poprawić jego funkcjonalność i wygląd w aplikacji.Opcje obejmują wyłączenie możliwości wyłączenia filtra podczas użytkowania, poprawę interaktywności i korzystanie z funkcji elementu opakowania, aby zaoszczędzić miejsce, gdy miejsce panelu jest ograniczone. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Wykład: Filter-Filter niestandardowy </div>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład omawia tworzenie niestandardowego filtra w GIS, co pozwala użytkownikom wybrać określone warstwy i tworzyć spersonalizowaneklauzule.Ta funkcjonalność zapewnia użytkownikom większą kontrolę i elastyczność w swoich operacjach GIS. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Proces obejmuje możliwość wyboru użytkowników z z góry określonych warstw.W danym przykładzie wykładowca zapewnia użytkownikowi trzy warstwy do wyboru, zwiększając wrażenia użytkownika poprzez ograniczenie złożoności wyboru. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Po wyborze warstwy użytkownik może utworzyć swoją klauzulę, warunki lub wymagania, które dane muszą spełnić.Na przykład użytkownik może określić funkcję geograficzną, taką jak dolina i wybrać konkretny obiekt związany z tą funkcją.Ta definicja klauzuli pozwala na precyzyjną i ukierunkowaną analizę danych w aplikacjach GIS. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Wykład: karta </iv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład omawia dostosowywanie kart w aplikacji, w szczególności używając widżetu karty w Esri#39;Builder doświadczenia.Karty te można zaprojektować tak, aby funkcjonują jako duży przycisk, uruchamiając akcję lub otwierając okno po kliknięciu, niezależnie od tego, gdzie użytkownik kliknie kartę. </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Do tych kart można dodać różnorodne widżety wbudowane, aby zwiększyć interaktywność i doświadczenie użytkownika.Wspomniane przykłady zawierają podgląd kamery internetowej na żywo lub tekst.Dodatkowe widżety zawierają widżet przycisku i widżet dzielnika, który oddziela poszczególne elementy na karcie. </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Tworzenie tych kart, w przeciwieństwie do generowania listy, może być bardziej czasochłonnym procesem.Jednak tworzenie karty szablonu, która może zostać zduplikowana, może usprawnić ten proces.Rezultat jest bardziej dynamiczny i interesujący wizualnie użytkownika, oferujący świeży wygląd podczas wchodzenia do aplikacji. </li>
+<li style = "font-size: 0,9EM; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład kończy się z pojęciem, że pomimo wymaganego dodatkowego wysiłku może przyczynić się użycie widżetu karty.do bardziej angażującego wrażenia użytkownika w aplikacji Builder Experience. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Wykład: zapytanie </iv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Widżet zapytania w ESRI Technologies jest znaczącym narzędziem, które pozwala użytkownikom tworzyć niestandardowe zapytacje atrybutów i przestrzennych w oparciuwarstwy na mapie.Na przykład można ustawić zapytanie atrybutu do filtrowania stoków narciarskich na podstawie odległości.Każde źródło danych musi być sformatowane osobno. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Widżet zapytania pozwala również na ustawienie okna wyników, które można dostosować do wyświetlania wyników w różnych wynikach w różnych wynikach w różnych wynikasposoby, takie jak poziomo lub podzielone na kilka stron.Wyniki można oddziaływać na różne sposoby, takie jak obliczanie statystyk, przejście do obiektu, wskazanie go na mapie i eksportowanie go. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Specjalne połączenie to kolejna funkcja w widżecie zapytania.Umożliwia to łączenie danych z różnych warstw w oparciu o związek przestrzenny.Na przykład można wybrać i wyświetlić stoki narciarskie w pewnej dolinie. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Widżet zapytania zawiera również funkcjonalność dodawania danych czasu wykonywania, które mogą pochodzić z Dodaj widżet danych lub wyniki.z innych widżetów.Ta funkcja pozwala na bardziej dynamiczne i responsywne mapy. </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Widogów zapytania pozwala również na rysowanie geometrii i tworzenie buforów wokół tych geometrii.Tę funkcjonalność można użyć do wyboru i podświetlania funkcji w określonej bliskości narysowanego kształtu. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Wykład: Search </iv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład omawia funkcjonalność i konfigurację widżetu wyszukiwania w ArcGis Online. </li>
+<li style = "font-size: 0.9EM; text-align: lewy; margines: 0; wyściółka: 0;"> Widżet wyszukiwania umożliwia użytkownikom wyszukiwanie określonych lokalizacji na podstawie danych dodanych do mapy internetowej lub usługi.Widżet można skonfigurować do wyszukiwania na określonych polach, takich jak nazwa kolejki, i wyświetlanie niektórych pola po wprowadzeniu nazwy. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Widżet można dostosować do zmiany nazwy źródła danych, ustaw ikonę i podać użytkownikowi wskazówki użytkownika.Może również funkcjonować jako filtr, ale tę opcję można wyłączyć. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Widżet może obsługiwać wiele źródeł danych.Może dostarczyć automatyczne sugeracje na podstawie wprowadzonej frazy, a liczbę wyświetlanych sugestii można dostosować. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Widżet obsługuje dwa style-klasyczne i drugi, co umożliwia rozszerzenie okien.Liczba sugestii dla każdego źródła i wartość domyślna można zdefiniować w przypadku wielu źródeł. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Widżet może sugerować bieżącą lokalizację i zapamiętać pewną liczbę poprzednich sugestii.Styl widżetu można dostosować zgodnie z preferencjami użytkownika. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Wykład: wyszukiwanie-wyszukiwanie-Trigger </iv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład omawia operacje, które można wykonywać w wyszukiwaniu widgetz w środowisku GIS.Kluczowe punkty obejmują filtrowanie danych, interakcję warstwy i użycie wyzwalaczy.Jeśli wybrano filtrowanie danych, można określić mapę do użycia i warstwy do interakcji.Jednak funkcjonalność spustu musi być włączona, aby działanie działało prawidłowo. </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Proces tworzenia nowego rekordu może stanowić wyzwania.Po dodaniu działania system może nie pozwolić na kontynuację z powodu braku najemcy, który może być warstwą geokodowaną.Użytkownik ma możliwość ustawienia wszystkich aspektów tej warstwy w razie potrzeby.Po dodaniu najemcy użytkownik może wybrać mapę, aby narysować nowy obiekt, wyznaczyć go jako warstwę roboczą i ustawić go jako warstwę domyślną.Tę warstwę można następnie współpracować, wyeksportować lub zapisać do wykorzystania w przyszłości. </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład bada również funkcjonalność danych widżetów wyzwalających.Pozwala to użytkownikowi zaznaczyć obiekt i zastosować do niego pewne działania.Użytkownik może użyć wyszukiwania widżetu, aby otworzyć inny widżet, taki jak widżet kontrolerów, w zależności od wprowadzonej frazy.Wybór widżetów do otwarcia jest elastyczny i zależy od potrzeb użytkownika.Jednak ważne jest, aby zauważyć, że widżety znajdujące się na innych stronach będą nadal otwierać na bieżącej stronie, niezależnie od ich pierwotnej lokalizacji. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Wykład: Dodaj dane </iv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład omawia widżet Dodaj dane, narzędzie z trzema opcjami pozyskiwania danych: wyszukiwanie, adres URL i plik.Funkcja wyszukiwania pozwala użytkownikom przeglądać zasoby ARCGIS Online i łączyć się z żywym Atlasem, zewnętrznym zestawem danych.Użytkownicy mogą tworzyć spersonalizowane filtry, np. Według właściciela, w celu ograniczenia źródeł danych. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Widżet umożliwia dodawanie danych za pomocą linku URL.Chociaż dane nie ładują się automatycznie na mapę, wyzwalacze można skonfigurować w celu automatycznego dodawania danych do mapy internetowej.Użytkownicy mogą sortować, filtrować i wyszukiwać dane. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Widżet obsługuje również dodawanie danych za pomocą plików, z obsługiwanymi formatami, w tym kształt plik, CSV, KML, GeOJSON i GEOJSON iGPX.Użytkownicy mogą zmieniać nazwy warstw i stosować filtry do danych.Widżet obsługuje również obliczenia statystyczne na podstawie zastosowanych filtrów. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Dodane dane można również edytować przy użyciu opcji danych wykonawczych, które pozyskuje dane z widżetu Dodaj dane.Jednak tę funkcjonalność można wyłączyć, aby uniemożliwić użytkownikom edycję dodanych danych. </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Widżet dodawania danych ma pewne ograniczenia wielkości.W szczególności nie może dodawać danych CSV z więcej niż 1000 rekordów, ponieważ nie przechowuje danych na serwerze i dodane dane muszą być wystarczająco lekkie, aby utrzymać stabilność aplikacji.Mogą również obowiązywać inne ograniczenia formatu. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Wykład: Wybierz-Wybierz-Wprowadzenie do Framework </iv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0,9EM; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład omówił zastosowanie widżetu wyboru w deski rozdzielczej GIS.Widżet jest skonfigurowany w taki sposób, że filtruje dane na całym świecie w całej aplikacji.Ta funkcja, choć korzystna dla niektórych zadań, może również stanowić wyzwania, ponieważ ogranicza możliwość wyboru różnych zestawów danych, chyba że poprzedni wybór jest pożądany. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykładowca podkreślił kluczowe wyzwanie z ramą źródła danych używanych na liście, co jest jego wpływem na jego wpływ na jego wpływ na jego wpływ naWidżet wyboru.Ponieważ framework globalnie filtruje dane na wielu stronach i widżetach, ogranicza możliwość wyboru różnych zestawów danych w widżecie wyboru, chyba że poprzedni wybór nie zostanie sprawdzony. </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Aby obejść to ograniczenie, wykładowca zasugerował utworzenie prostego filtra w postaci powiększenia.Umożliwia to poprawnie funkcjonowanie aplikacji bez filtrowania globalnego nałożonego przez framework.Ta regulacja zapewnia, że ​​interaktywna deska rozdzielcza działa skutecznie i umożliwia bardziej elastyczne użycie widżetu selekcji. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Wykład: Wybierz </iv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład omawia funkcjonalność widżetu wyboru w GIS, z naciskiem na wybór atrybutów i użycie korzystaniaDane wykonawcze.Widżet pozwala na dodanie i wybór danych opartych na określonych atrybutach.Dane mogą być predefiniowane lub dodane jako nowe klauzule, a jeśli ta funkcja zostanie wyłączona, dane nie pojawią się. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład podkreśla również interakcję z mapą za pomocą widżetu wyboru.Obejmuje to wybór mapy do interakcji, tworzenie warstw do wyboru, dołączanie danych wykonawczych i włączenie wyboru SQL.Wykład wyjaśnia różnice w trybach selekcji, wpływ włączania lub wyłączania wyboru SQL &#39;opcja i koncepcja wyboru podzbioru. </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład omawia dodatkowo funkcję znaną jako Specjalna Wybór, &#39;gdzie można wyróżnić wybrane obiekty, które przecinają się z innymi.Wykład podkreśla funkcję, w której dane ze wszystkich wybranych obiektów można wyeksportować do plików CSV, a nowe warstwy można tworzyć i dodać do mapy w celu dalszej analizy.Wykład wspomina również o możliwości filtrowania danych, oczyszczania wyborów i ograniczania przycisków działania. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1em; font-Weight: Bold;"> Wykład: interaktywność aplikacji-URL </iv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład omawia znaczenie intuicyjnej interaktywności użytkownika w aplikacji, szczególnie koncentrując się na poprawie nawigacji do pulpitu nawigacyjnego na pulpit nawigacyjnyoraz Statystyka danej doliny.Obecna konfiguracja nie jest przyjazna dla użytkownika, ponieważ wymaga kilku kroków, zanim użytkownik będzie w stanie wyświetlić statystyki wybranej doliny. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Proponowane rozwiązanie obejmuje użycie parametrów URL do bezpośredniego połączenia ze stroną statystyki wybranej doliny.Osiąga się to poprzez aplikację Builder Experience w ArcGIS Online, która umożliwia dostosowanie linków URL.Parametry URL są ustawione na filtrowanie danych zgodnie z wybraną doliną, poprawia interaktywność i przyjazność dla użytkownika aplikacji. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład przedstawia również proces tworzenia tych niestandardowych linków URL.Obejmuje to wskazanie żądanej doliny w aplikacji, nawigację do odpowiedniej strony statystyki (strona 4) i kopiowanie dynamicznie zmieniającego się linku.Ten link jest następnie używany do zastąpienia istniejącego adresu URL łącza, skutecznie konfigurując bezpośrednią ścieżkę do strony statystycznej dla wybranej doliny. </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Dla celów estetycznych i zachowania spójnego wyglądu w aplikacji wykład sugeruje użycie markerów HTML.Służą one do wyświetlania określonego słowa kluczowego w aplikacji zamiast całego linku URL.To dodatkowo zwiększa wrażenia użytkownika, dzięki czemu nawigacja jest bardziej intuicyjna i wizualnie przyjemna. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Wykład: Konfiguracja z deską rozdzielczą-URL </iv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład omawia proces tworzenia i używania pulpitu nawigacyjnego w GIS, szczególnie przy użyciu ArcGis Online.Głośnik wyjaśnia, jak utworzyć link URL odpowiedzialny za pulpit nawigacyjny, który filtruje w określonych dolinach opartych na parametrach ustawionych po linku URL.Umożliwia to użytkownikom obliczanie statystyk dla określonych dolin, zwiększenie doświadczenia użytkownika i szczegółowości analizy danych. </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład podkreśla zalety używania pulpitu nawigacyjnego nad wykresami w aplikacji w przypadku dużych zestawów danych.Podczas gdy wykresy w aplikacji mają ograniczenia, takie jak maksymalnie 300 rekordów, pulpity nawigacyjne mogą obsługiwać większe zestawy danych bez takich ograniczeń.To sprawia, że ​​pulpity rozdzielcze jest bardziej wszechstronnym narzędziem do wizualizacji i analizy danych, takich jak trasa narciarza przez cały dzień. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> głośnik pokazuje, jak dodać parametry do pulpitu nawigacyjnego, które można filtrować na podstawie określonych kategorii, takich jak kategorie, takie jak The Categies, takie jak The Categies, takie jak The Categies, takie jak The Categies, takie jak The Categies, takie jak The Categies, takie jakname of the valley, numerical values, or date/duration data.Pokazują również, jak podłączyć pulpit nawigacyjny z aplikacją Builder Experience za pomocą Widget Settle.Proces ten polega na wstawieniu łącza URL do widżetu i podłączeniu go z odpowiednim zasobem danych.Mówca wyjaśnia, jak używać języka arkadowego do wypełnienia pól w ArcGIS online, umożliwiając utworzenie czystego linku URL bez parametru. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład dodatkowo opracowuje sposób modyfikacji parametrów w celu filtrowania danych bardziej szczegółowo.Na przykład pokazuje, jak dodać parametr, który filtruje dane w oparciu o ilość czasu, w którym narciarz wydał w określonej dolinie.Osiąga się to poprzez wybór prawidłowej kategorii, nazywanie parametru i definiowanie tego, co chcesz osiągnąć. </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wreszcie głośnik porównuje proces konstruowania okrągłego wykresu w samej aplikacji konstruktora doświadczeń w porównaniu z pulpitem deski rozdzielczej.Chociaż można go utworzyć w aplikacji, jest to trudniejsze i wymaga większej praktyki.Używanie pulpitów nawigacyjnych w tym celu jest prostsze i wydajne. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Wykład: ankieta-ankieta123 </iv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Badanie widżetów jest wszechstronną funkcją w aplikacji konstruktora doświadczeń, która umożliwia integrację z aplikacją Survey123.Zapewnia możliwość tworzenia, edytowania i wdrażania ankiet w aplikacji, oferując elastyczność w projektowaniu widżetu i jego pojawiania się w aplikacji. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Builder doświadczeń pozwala na dostosowanie widżetu ankiety, w tym dodanie elementów takich jak stopki, kod i kod iOpcje tła.Możliwe także pominięcie elementów, takich jak opisy, w zależności od preferencji użytkownika. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Tworzenie aplikacji Survey123 generuje również folder zawierający warstwy i widoki.Warstwy koncentrują się na odpowiedzi i widokach zapewniają ograniczony dostęp do zasobów, dzięki czemu są lżejsze i odpowiednie jako warstwy wejściowe dla aplikacji Builder Experience. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Badanie widżetów oferuje intrygujące funkcje, takie jak tworzenie nowych rekordów, edycja istniejących i czytanie źródła, z którego źródło, z których źródło, z których źródło, z których źródło, z których źródło, z których w miejscu, w którym w miejscu, w którym The the the the the the the the the the how the the the the the how the the the the the hope the the the the the hope the the the the the the hope the the the the the the shesAplikacja uzyskuje zasoby. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Widżet pozwala również użytkownikom wyodrębniać informacje z różnych warstw.Na przykład, jeśli jest to warstwa śledząca trasę narciarza, można to połączyć z polem w ankiecie, automatyzując wprowadzanie danych i zapisując użytkownika z ręcznego wejścia. </li> </li> </li> </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> chociaż może użyć widżetu rozliczającego do obsługi aplikacji, takie podejście ma takie ograniczeniajako brak kontroli nad niektórymi elementami i trudnościami w konfigurowaniu ankiety z aplikacji Builder.
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Wykład: Survey-Survey123-GlobalID </iv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład omawia użycie globalnych identyfikatorów i rekordów w aplikacjach GIS.Użytkownicy muszą być w stanie określić rekord, który chcą wyświetlić.Można to zrobić na różne sposoby, na przykład wskazanie punktów na mapie lub korzystanie z listy.W przykładzie użyto prezentacji dodawania listy do aplikacji Builder Experience i konfigurowanie jej ze źródłem, identyfikatorem globalnym </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykładowca wyjaśnia, że ​​aplikacja konstruktora doświadczeń nie tylko pozwala na zarządzanie zasobami na podstawie warstw obecnych w warstwach obecnych wMapa, ale zarządza również samodzielnymi warstwami, tj. Niezależnymi warstwami.Podkreśla to podwójny charakter aplikacji, koncentrując się zarówno na widżetach mapocentrycznych, jak i widżetach zorientowanych na dane. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład podkreśla, że ​​aplikacja Builder Experience musi być prawidłowo skonfigurowana, aby funkcjonować optymalnie.Na przykład, jeśli dane zostaną dodane do mapy, można wskazać tylko jedną warstwę.Jeśli należy wskazać obiekty z mapy, konfiguracja widżetu musi być modyfikowana inaczej, aby pasować do mapy.Wykład wykazał, że jeden widget działał tak, jak był skonfigurowany do warstwy na mapie, podczas gdy drugi był odpowiedzialny za wyzwalanie aspektów z określonej warstwy.To pokazuje znaczenie właściwej konfiguracji widżetu w aplikacjach GIS. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1em; font-Weight: Bold;"> Wykład: raport-Raport z funkcji-Survey123 </iv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład skupił się na użyciu widżetu w połączeniu z aplikacją Survey123 w celu wygenerowania dostępnych raportów w PDF lub .xformaty.Widżet wymaga źródła danych, które może być warstwą lub widokami. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Po skonfigurowaniu źródła danych należy wybrać szablon do układu raportu.Ten szablon można pobrać w formacie .x i edytować, aby odpowiadały potrzebom użytkownika.Po prawidłowym wykonaniu raportu ścieżka musi zostać określona, ​​a raport może zostać wypełniony, opisany i zapisany. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład obejmował również sposób kontrolowania widoku użytkownika końcowego w aplikacji iIle informacji należy zawierać w raporcie.Użytkownik może również ustalić, czy użytkownicy końcowi powinni być w stanie wyświetlić załadowany szablon, ponieważ może istnieć wiele szablonów raportów do wyboru. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Prezenter obejmował również opcję zapisania raportu pod określoną nazwą i gdzie go zapisać.Istnieje również opcja zastąpienia raportów, jeśli mają one taką samą nazwę, czy w ogóle nie zapisać raportów. </li>
+<li style = "font-size: 0,9EM; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład zakończony pokazując, jak wygenerować raporty.Po wygenerowaniu raporty można pobrać.Ukończony raport zawiera wszystkie parametry określone w ankiecie 123. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Proces ten, wykazany za pośrednictwem aplikacji Builder Experience, zapewnia szybki i łatwy sposób generowania raportów na podstawie danych na podstawie danych na podstawie danychzebrane z aplikacji Survey 123. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1em; font-Weight: Bold;"> Wykład: wykres </iv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład skupił się na użyciu narzędzia Widgetz do tworzenia wykresów w aplikacji, ze szczególnym naciskiem na naciskMapowanie nachyleń narciarskich w różnych dolinach.Narzędzie pozwala użytkownikowi wybrać rodzaj wykresu, w tym pasek, linia, okrągły, histogram, a nawet wskaźniki, podczas gdy źródło danych można sortować na podstawie różnych parametrów, takich jak nazwa dolin lub liczba poszczególnych elementów w każdymDolina. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład podkreślił również opcje dostosowywania dostępnych w narzędziu, w tym zmiana wyglądu serii w celu dopasowaniaKolory w legendzie, definiowanie kategorii, ustawianie kolorów dla stoków narciarskich i optymalizacja wyświetlania zer na wykresie.Istnieje również możliwość modyfikacji osi x i y, dodania siatek, zmiany koloru slajdu i dostosowania tytułu, opisu i tła wykresu.
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład podkreślił znaczenie interaktywności w aplikacji.Mapa i wykres mogą być interaktywne, zmieniając się na podstawie zakresu mapy.Zauważono jednak, że może to potencjalnie ograniczyć zdolność użytkownika do filtrowania danych zgodnie z ich potrzebami.Aby to obejść, wykład sugerował dodanie widżetu wyszukiwania, aby umożliwić użytkownikom wprowadzanie nazw stoków i odpowiednio filtrować wykres.Narzędzie pozwala również na działanie, które przy wyborze obiektu na mapie usuwa mapę i powiększa wybrane nachylenie narciarskie. </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wreszcie wykładowca omówił potencjalne problemy, gdy nachylenie narciarskie jest poza domyślnym widokiem, co sugeruje dostosowanie zakresu zakresuUwzględnienie wszystkich danych może rozwiązać ten problem. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> wykład: wykres-wykres-pulpit pulpitowy </iv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0,9EM; text-align: lewy; margines: 0; wyściółka: 0;"> Wykładowca omawia przy użyciu zastosowania budowniczego doświadczenia i wpływu interaktywności na jego wydajność.Podczas gdy interaktywność poprawia możliwości aplikacji, spowalnia również jej działanie.Rozwiązaniem do utrzymania stabilności i prędkości jest wykorzystanie rozwiązania deski rozdzielczej.Aplikację deski rozdzielczej może być tworzona niezależnie, a następnie zintegrować z aplikacją Builder Experience. </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykładowca wyjaśnia, że ​​chociaż wykres w aplikacji deski rozdzielczej nie jest interaktywny, można go skutecznie filtrować.Na przykład w kontekście wyszukiwania określonej doliny lub ścieżki narciarskiej wykres można filtrować w celu wyświetlania informacji dotyczących wybranego parametru. </li>
+<li style = "font-size: 0,9EM; text-align: lewy; margines: 0; wyściółka: 0;"> Wykładowca podkreśla, że ​​interaktywny wykres stara się dostarczyć określone złożone informacje, takie jak liczba określonych rodzajów rodzajów rodzajówZachwyty narciarskie.Aby poradzić sobie z takimi zadaniami, trzeba być zorganizowana kolejna wykres dostarczająca tych informacji.Jednak na desce rozdzielczej można dodać dodatkowy parametr, aby obsłużyć ten poziom szczegółowości - na przykład poziom trudności nachylenia narciarstwa.Umożliwia to aplikację przyjazną dla użytkownika, która dostarcza kompleksowych informacji o ośrodku narciarskim. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> wykład: wykres-wykres-framework </iv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład omawia integrację wykresów z mapami w kontekście GIS.W szczególności prezenter wyjaśnia, w jaki sposób wykresy mogą być używane jako wyzwalacze do filtrowania i wyróżniania danych na mapie.Odbywa się to przez dodanie nowego spustu, wybieranie obiektów na wykresie, a następnie określenie, na której warstwie będzie miało miejsce. </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> W podanym przykładzie warstwa nachyleń narciarskich jest wybrana, a działanie jest powiązane z obiektami z obiektów z obiektów z obiektów z obiektów z obiektów z obiektów z obiektów z obiektów z obiektów z obiektów z obiektów z obiektów z obiektów zwykres.Nazwa pola dolin jest wybierana jako pola rozsądne, ponieważ identyfikator obiektu odnosi się do każdego nachylenia narciarstwa, podczas gdy grupy wykresu zbliżają się do określonego poziomu. </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład obejmuje również potencjalne pułapki i rozwiązania podczas pracy z tą integracją.Na przykład wybranie identyfikatora obiektu dla wykresu i mapy może spowodować, że na mapie nie pojawią się warstwy, jeśli na wykresie dokonano pojedynczego wyboru.Prezenter sugeruje wypróbowanie wszystkich opcji i nie bój się popełniania błędów, ponieważ zmiany można odwrócić, odświeżając stronę internetową. </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Mówca podkreśla znaczenie regularnego oszczędzania pracy, aby zapewnić, że wszelkie zmiany nie zostały utracone, i utrzymywać A Utrzymanie Akopia zapasowa obecnego stanu aplikacji. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Rozdział Sekcja 8-Widget oparty na mapie </iv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+<br>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Wykład: Rolling-Swipe </viv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład omówił użycie widżetu toczenia w aplikacjach mapowania, co zapewnia możliwość czytania i interakcji z mapąelementy.Widżet pozwala użytkownikom wybierać między prostymi i zaawansowanymi opcjami, z zdolnością do działania w ramach jednej mapy lub między mapami sieciowymi (sceny internetowe) i scenami internetowymi (WebScena). </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Jedną z kluczowych cech widżetu toczenia jest jego zdolność do wyświetlania różnych warstw mapy.Przez wdrożenie widżetu ”W górę lub w dół użytkownicy mogą selektywnie wyświetlać różne elementy mapy, takie jak obiekty liniowe lub powierzchniowe.Widżet pozwala również na dostosowywanie, w tym możliwość ustawienia wysokości, na której „zamek błyskawiczny”pojawia się na mapie, zmień jego kolor i przełącz widoczność poszczególnych warstw. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład podkreślił również funkcjonalność widżetu, gdy jest używana z wieloma źródłami, takimi jak mapy internetowe lub sceny internetowe lub sceny internetowe.Jednak podczas pracy z wieloma źródłami możliwość włączenia lub wyłączania poszczególnych warstw jest niedostępna.Użytkownik musiałby wyłączyć zamianę widoku, a następnie włączyć lub wyłączyć warstwy na prawej mapie, a następnie ponownie włączyć przycisk zamiany, aby osiągnąć pożądany efekt. </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> omówiono również zaawansowana metoda widżetu, która jest obsługiwana tylko dla jednego źródła.Ta metoda wymaga od użytkownika wybrania co najmniej dwóch warstw i umożliwia im interakcję z mapą poprzez przewijanie myszy.To oferuje kolejną warstwę głębokości do wizualnej analizy mapy. </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> W zakończeniu wykład podkreślił możliwość dodawania innego źródła do widżetu mapy i użycia zamiany z za pomocąMapa internetowa lub scena internetowa za pomocą widżetu Rolling. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1em; font-Weight: Bold;"> Wykład: Swipe-zakładki </iv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład podkreśla użycie wielu źródeł na mapie widżetu, co daje możliwość przełączania między różnymi mapami.Proces ten nie jest jednak bardzo przyjazny dla użytkownika i można go ulepszyć. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykładowca sugeruje użycie zakładek w aplikacji jako rozwiązania tego wyzwania interfejsu użytkownika.Tworząc zakładki zarówno dla WebMapa, jak i WebScena, użytkownicy mogą łatwiej nawigować między różnymi widokami. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Proces obejmuje tworzenie kart dla WebScena i WebMapa.Ta funkcja umożliwia użytkownikowi końcowym swobodne przełączanie między różnymi widokami, dzięki czemu wykorzystanie aplikacji jest bardziej intuicyjne i przyjazne dla użytkownika. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> wykład: bliski me </iv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład opisuje użycie „najbliżej mnie”Widżet w aplikacji GIS, która pomaga w identyfikacji i analizie bliskości obiektów na mapie.Kluczowe wyniki obejmują: </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Widżet pozwala użytkownikowi wybrać obiekty znajdujące się w najbliższym punkcie na mapie za pomocą zasięgu zasięgu mapymapuj lub wskazuj punkt, linia lub grunt treningowy, który oznacza ustawiony odległość. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Konfiguracja widżetu zawiera ustawienia do modyfikacji nazwy etykiety, czcionki, rozmiaru, koloru i definiowania odległości do odległości dowprowadzić się do aplikacji. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Widżet obsługuje wiele opcji analizy, takich jak analiza najbliższego obiektu, wszystkie najbliższe obiekty i całkowita analiza analizyprzedmiotów w środowisku.Użytkownicy mogą określić, jakie pola powinny być widoczne w konfiguracji i czy obliczona odległość powinna zostać wyeksportowana. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Funkcjonalność i wyświetlacz widżetu można dalej dostosować: </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Użytkownicy mogą sortować i grupować obiekty wyświetlane na podstawie odległości lub innych pól, takich jak id. </li>
+<li style = "font-size: 0.9EM; text-align: lewy; margines: 0; wyściółka: 0;"> Użytkownicy mogą wyróżnić wyniki na mapie i wybrać niektóre opcje. </li> </li> </li> </li> </li> </li> </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Widżet obsługuje wiele jednoczesnych analiz, a użytkownicy mogą dostosować kolejność wyświetlania tych analiz. </li.>
+<li style = "font-size: 0.9em; text-align: left; margin: 0; wyściółka: 0;"> „najbliżej mnie”Widżet można również użyć do przeprowadzenia analizy na podstawie wielu warstw, a wyniki można wykorzystać jako dane wejściowe do kolejnych analiz w innych widżetach. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1em; font-Weight: Bold;"> Wykład: Moja lokalizacja </iv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0.9EM; text-align: lewy; margines: 0; wyściółka: 0;"> Widżet mojej lokalizacji na platformie internetowej ArcGIS pozwala użytkownikom zlokalizować się na mapie, z opcjami dostosowywaniaWygląd mapy, kolor punktowy i skala wyświetlania. </li>
+<li style = "font-size: 0.9EM; text-align: lewy; margines: 0; wyściółka: 0;"> Ten widżet zapewnia również opcje pokazania kierunku kompasu, dokładności lokalizacji i przedziałów czasowych dla gromadzenia danych w celu optymalizacji rzeczywistości-Śledzenie czasu.Użytkownik może podgląd struktury danych przed rozpoczęciem gromadzenia danych i w razie potrzeby może modyfikować kolejność danych. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Widżet obsługuje śledzenie lokalizacji w czasie rzeczywistym i może ograniczyć wyświetlanie zebranych danych z określonymi przedziałami (np.co 5 lub 15 sekund).Umożliwia także użytkownikom podgląd wcześniej utworzonych ścieżek i przeglądanie listy warstw formowania. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Widżet można ustawić na automatycznie uruchamianie gromadzenia danych, gdy użytkownik uruchamia aplikację.Tam jest opcja ukrycia lokalizacji użytkownika na mapie, jeśli gromadzenie danych nie jest pożądane. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Funkcja rozciąga się na eksport zebranych danych lokalizacji i tworzeniu poszczególnych ścieżek, które później można oddzielić do analizy.Jest to przydatne na przykład w śledzeniu i rejestrowaniu prędkości i trasy nachylenia narciarstwa. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Wykład: Program modelowania-Modeler i analityk biznesowy-Usługi użyteczne </viv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład omówił użycie widżetu analityka biznesowego w ArcGIS online, który może tworzyć infografiki na podstawie określonych punktówlub regiony na mapie.Te infografiki można dostosowywać, eksportować do określonych formatów lub używać do tworzenia dynamicznego HTML.Kluczową funkcją tej usługi jest usługa wzbogacania, która czerpie zasoby z ArcGIS Online.Podano przykład używania narzędzia do identyfikacji pobliskich restauracji w wybranym obszarze. </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład wprowadził widżet, który pomaga w identyfikowaniu wygodnych miejsc na mapie dla określonych celów analitycznych.Widżet wykorzystuje usługi, które należy podłączyć, i wspomniano o dwóch takich usługach.Po załadowaniu usługi użytkownik może określić parametry do analizy, takie jak poszukiwanie obszarów odpowiednich do budowania stoków narciarskich w trudnych warunkach.Użytkownik może dostosować wagę różnych czynników w analizie, takich jak nachylenie i pokrycie terenu. </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład podkreślił, że narzędzia te oferują silne i szybkie możliwości analizy, umożliwiając szeroką gamę aplikacji, od oddziałów, od odIdentyfikacja trudnych lokalizacji nachyleń narciarskich do badania populacji, litologii i zmian pogody.Wyniki mogą być znaczne i mogą być używane do różnych celów, nie ograniczają się do przykładów podanych w wykładzie. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Wykład: Wskazówki i druk </viv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0.9em; text-align: left; margines: 0; wyściółka: 0;"> Aplikacja Builder Experience w ArcGis Online pozwala nam dodawać różne rodzaje usług, takie jak usługi geokodingowe, usługi drukowania, usługi drukowaniaoraz usługi geoprzestarskie dla naszego ekosystemu GIS.Na przykład możemy uzyskać usługę wskazującą problemy na globalnych drogach. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> widżety są istotnymi elementami w środowisku konstruktora doświadczeń.Używają i wyświetlają usługi dodane do ekosystemu.Przykładem jest widżet DirectX, który korzysta z usługi wszytych do ArcGIS online, aby pokazać drogę między dwoma punktami a drugą usługą dla adresów geokodowania. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Widżet wydruku jest interesującą funkcją, szczególnie przydatną do ustawień korporacyjnych.Umożliwia dostosowanie układu drukowania, w tym logo, formatu, tytułu, skali i opcji zawarcia tabeli atrybutów opartych na naszych warstwach.Umożliwia także podgląd układu drukowania i dostosowywanie parametrów, takich jak system mapowania, jakość druku i jednostki.Jednak tło nie uczestniczy w wydruku. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Ekosystem GIS jest elastyczny i można go dostosować na podstawie lokalizacji użytkownika.Na przykład, jeśli użytkownik jest w Polsce, może ustawić system metryczny, podczas gdy we Francji może użyć systemu Lambert.Jednak system mapy domyślnie do Web Mercator. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład koncentruje się głównie na tym, jak wskazówki widżetu i drukują widżet w środowisku Builder Online. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Wykład: analiza </iv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0,9EM; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład omawia użycie widżetu w aplikacjach GIS do przeprowadzenia analizy danych na mapach.Ten widżet jest dodawany do listy zestawu narzędzi do późniejszego użycia w analizie.Wyniki analizy można automatycznie dodać do mapy i istnieje opcja dla użytkownika do pobrania wyników. </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Samouczek wyjaśnia proces wyboru punktów do analizy, wybierania obszaru zainteresowania (w tym przypadku adolinę) i wskazując netto &#39; netto;do wygenerowania.Samouczek podkreśla znaczenie zliczenia liczby obiektów lub punktów zaangażowanych w analizę (w tym przypadku 20 przyjaciół i 5 dolin, łącznie 25 obiektów), ponieważ wpływa to na ilość zasobów (określanych jako pożyczki i pożyczki i#39;) Używany do analizy. </li>
+<li style = "font-size: 0,9EM; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład wspomina również o możliwości obliczenia statystyk i grupowania danych na podstawie określonych kryteriów (np. Pochodzącego pochodzenia z pochodzenia.Przykładu &#39; w przykładzie).Wyjście analizy należy wymienić i zapisać w określonej lokalizacji. </li>
+<li style = "font-size: 0,9EM; text-align: lewy; margines: 0; wyściółka: 0;"> Ustawienia środowiska lub rozmieszczenie warstw można również ustawić, a zakres analizy można zawężić.W samouczku wspomina także o możliwości przeglądania szczegółów warstwy w ArcGIS online, zobacz narzędzie użyte do analizy i usunąć historię analizy. </li>
+<li style = "font-size: 0,9EM; text-align: lewy; margines: 0; wyściółka: 0;"> Wynik analizy jest automatycznie dodawany do mapy i na stałe przechowywane w arcgis zasobów online.Dane mogą być wyeksportowane, a system referencyjny i zasięg wyjścia. </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wreszcie samouczek sugeruje dodanie legendy do aplikacji, aby lepiej interpretować wynik analizy.Analiza w tym przykładzie zidentyfikowała doliny o najwyższym stężeniu znajomych &#39;. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Wykład: analiza-ciąg dalszy </iv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład omawia możliwości narzędzia analizy w wzbogacaniu istniejących danych GIS o dodatkowe atrybuty.Proces ten jest przeprowadzany za pośrednictwem funkcji wzbogacania danych ArcGIS online. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> głośnik ilustruje, jak wykonywać wzbogacenie danych, wybierając określony zestaw danych (w tym przypadku doliny) i wybierając dodatkowe dodatkoweDane (wydatki ludzi na jedzenie i alkohol) do integracji z oryginalnym zestawem danych.Wzbogacone dane są następnie nazwane i przygotowane do analizy. </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Po zakończeniu wzbogacania danych i analizy wyniki można dodać do mapy.Pozwala to na wizualizację wzbogaconych danych w różnych obszarach geograficznych, takich jak Dolina Courchevel, Marybelle Valley, Les Minres, Val Threrens i Orel.To pokazuje, w jaki sposób wzbogacenie danych może zapewnić nowe informacje na temat istniejących zestawów danych. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Wykład: pomiar-Współrzędne-Konwersja współrzędnych </viv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Widżet pomiarowy: To narzędzie umożliwia obliczenia w czasie rzeczywistym i konwersje jednostek na mapie, pomagając w pomiarze pomiarudystansów i powierzchni.Użytkownicy mogą manipulować sposób narysowania linii pomiarowej i wybrać jednostki pomiaru.Klikając klawisz sterowania, użytkownicy mogą włączyć funkcję automatycznej atrakcji tego widżetu. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Widżet koordynacji: ten widżet pomaga użytkownikom w rysowaniu informacji o współrzędnych dowolnej konkretnej lokalizacji.Informacje można następnie skopiować do prezentacji lub do użytku w widżecie konwersji współrzędnych.Widżet pozwala również użytkownikom dodawać różne systemy współrzędnych, zapewniając, że wybrany system jest wskaźnika dla dokładności.Zapewnia również opcje zmiany dokładności i przełączania między długości i szerokości geograficznej. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; Wyściółka: 0;"> Widżet konwersji współrzędnych: Ten widżet konwertuje współrzędne w inne formaty, takie jak adresy, wspomagając procesy geokodowania.Konwertowane współrzędne można skopiować do użytku zewnętrznego.Pozwala także użytkownikom modyfikować styl okna wyświetlania, dodać punkty i zarządzać tymi punktami.Widżet zapewnia różnorodne opcje konwersji, w tym współrzędne przekształcania adresów, innych współrzędnych, długości geograficznej, szerokości geograficznej lub systemów takich jak UTM.Te preferencje konwersji można w razie potrzeby dostosowywać i odwrócić. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Rozdział Sekcja 9-elementy 3D-kontroler widget </iv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+<br>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile -header" style = "font -size: 1.1EM; font -Weight: Bold;"> Wykład: 3D Toolbox - 3D Widget Toolbox - kontroler lotu - kontroler much </viv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład wprowadza kontroler widżetów i jego użycie, szczególnie z aplikacjami 3D.Kontroler Widgets jest centralnym narzędziem w zarządzaniu sposobem interakcji aplikacji z użytkownikiem i można ją dostosować do lepszego interfejsu użytkownika.Zawiera opcje takie jak publikowanie aplikacji za pośrednictwem różnych kanałów mediów społecznościowych, e -maili, kodów QR lub osadzenie kodu źródłowego. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> kontroler widgets umożliwia również dodanie widżetu menu w celu łatwej nawigacji między różnymi stronami aplikacji.Wygląd tego widżetu można zmodyfikować, w tym dodanie ikon, wyrównanie pionowe i dodanie tła. </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład omawia określony widżet 3D, który umożliwia przeglądanie i interakcję danych 3D na różne sposoby.Ten widżet pozwala na „Flights”lub nawigacja przez scenę 3D.Opcje obejmują obrót wokół punktu, lot wzdłuż linii, którą można oznaczyć, lub obrót wzdłuż narysowanej trasy. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład omawia dodatkowo narzędzia dla użytkowników aspirujących do pracy w kontekście 3D.Obejmuje to funkcje takie jak analiza odlewania cieni, przeprowadzanie analizy widoczności i analizy przekrojowe. </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład wyjaśnia różnicę między sceną globalną a sceną lokalną.Globalna scena jest bardziej odpowiednia dla dużych regionów lub kontynentów, podczas gdy lokalna scena jest lepsza dla mniejszych wydarzeń. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Podsumowanie kontroler widżetów i powiązane narzędzia odgrywają kluczową rolę w poprawie wrażeń użytkownika i interakcji z interakcją z użytkownikiem zAplikacje GIS, szczególnie w kontekście analizy danych 3D. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Wykład: Widget Controller </iv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład omawia różne manipulacje i dostosowania, które można wykonać do kontrolera widżetów.Obejmują one przenoszenie widżetów do różnych części ekranu, dając użytkownikom możliwość wyboru jednego lub wszystkich widżetów oraz decydowanie o tym, czy widżety są otwarte same, czy obok siebie. </li> </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Dalej bada opcje dostosowywania wyglądu poszczególnych elementów w kontrolerze widżetów, takich jak kształt, rozmiar, rozmiar,oraz informacje wyświetlane podczas unoszenia się nad określonym aspektem.Użytkownicy mogą również modyfikować nazwy widżetów i zmienić ich ikony, w tym ich kolor. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Dodatkowo użytkownicy mogą dostosować kierunek wyświetlania i odcinek widżetów, aby upewnić się, że pasują do użytkownika &#39; s styl i rozmiar ekranu, zapobiegając nakładaniu się elementów.Kontroler oferuje możliwość przełączania między widżetami i wtyczania wszystkich innych widżetów w dodatkowe okno, umożliwiając bardziej wydajny i przyjazny dla użytkownika interfejs. </li>
+<li style = "font-size: 0.9em; text-align: left; margines: 0; wyściółka: 0;"> Wreszcie, to podkreśla, że ​​te dostosowania poprawia czytelność i wrażenia użytkownika, umożliwiając użytkownikom łatwe wybóri użyj potrzebnych widżetów. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1em; font-Weight: Bold;"> Rozdział Sekcja 10-Dynamiczny tekst-Widoki danych </iv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+<br>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1em; font-Weight: Bold;"> Wykład: wyrażenia-tekst dynamiczny </iv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład omawia użycie widżetu tekstowego w budowniczym doświadczenia w tworzeniu treści dynamicznej, koncentrując się na jej użyciu z użyciem z jego używaniemWiele źródeł danych i złożone obliczenia.Należy zauważyć, że wymaga innego podejścia w porównaniu z innymi widżetami i może wykonywać obliczenia obejmujące wiele pól z oddzielnych tabel. </li>
+<li style = "font-size: 0.9em; text-align: left; margines: 0; wyściółka: 0;"> Dostarczono kompleksowy przewodnik na temat aktywacji i wykorzystania widżetu tekstowego, w tym wprowadzania i edytowania tekstu tekstu i edytowania tekstu.oraz jak włączyć i wykorzystywać dane dynamiczne.Źródła danych muszą być określone i można wskazać parametry zainteresowania. </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład opracowuje również wdrożenie „Widoków &#39;W widżecie tekstowym, który można tworzyć, edytować i sortować.Zauważył, że poglądy mogą czasem zachowywać się nieintuicyjnie, a zmiany nie zawsze mogą odzwierciedlać natychmiast. </li>
+<li style = "font-size: 0,9em; text-align: left; margin: 0; wyściółka: 0;"> koncepcja oznaczonego obiektu &#39;jest wprowadzany, który odnosi się do obiektu, który można wybrać na mapie.Wykład wyjaśnia, jak dodać tekst dynamiczny, który wyświetla wybraną dolinę na mapie. </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykorzystanie wyrażeń i statystyki jest omawiane dla zaawansowanych operacji, takich jak obliczanie liczby dolin i suma sumobszar.Wykład dotyka również potencjalnych problemów i rozwiązań podczas pracy z tymi funkcjami. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład kończy się wyjaśnieniem, jak podłączyć inne źródło danych, korzystając z przykładu dodawania informacji o długości długościNarciarstwo zbliża się do danych o dolinach.Pozwala to na złożone obliczenia, które nie byłyby możliwe w samej aplikacji pulpitowej. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Wykład: Views </iv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład wyjaśnia, jak korzystać z widoków w aplikacji budowniczej, koncentrując się na danych nachylenia narciarskich.Widoki są podzbiorami warstwy, która zapewnia różne perspektywy tych samych danych podstawowych, umożliwiając szybsze czasy ładowania i lepsze zarządzanie zasobami w dużych zestawach danych. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> instruktor pokazuje, jak utworzyć widok na mapie internetowej.Przykład koncentruje się na tworzeniu widoków dla określonych dolin (Courchevel i Maribel) w większym zestawie danych nachyleń narciarskich.Kroki obejmują zlokalizowanie odpowiedniej warstwy (nachylenia narciarskie), tworzenie widoku, zmianę nazwy i filtrowanie danych w celu odzwierciedlenia pożądanej doliny.Możliwe jest również sortowanie danych w widokach, przykłady przez sortowanie stoków według ich długości. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład podkreśla znaczenie zarządzania widokami, w tym ustawienie widoków domyślnych.Domyślny widok filtruje dane na poziomie podstawowym, wpływając na to, co jest dostępne w innych poglądach.Przykład pokazał, że po ustawieniu domyślnego widoku dla doliny Maribel, dane związane z doliną Courchevel stały się niedostępne, dopóki filtr nie został usunięty. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> widoki można zarządzać indywidualnie, sklonowane, usuwane i sortowane na podstawie wielu pól.Ustawienia widoku mogą również ograniczyć liczbę wyświetlanych rekordów, które pomagają w zarządzaniu zasobami.Jednak konfigurowanie poszczególnych widoków może wymagać ręcznych regulacji, jeśli domyślne ustawienia widoku zostały zmienione. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wreszcie wykład wprowadza koncepcję widoku wyboru, który wyświetla wybrane obiekty z mapy.Ta funkcja pozwala użytkownikom zebrać określone elementy w jednym miejscu, ułatwiając łatwiejszą nawigację i analizę. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1em; font-Weight: Bold;"> Rozdział Sekcja 11-Szablony </iv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+<br>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Wykład: tworzenie szablonów </iv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0,9EM; text-align: lewy; margines: 0; Padding: 0;"> Esri &#39; S Builder Experience zapewnia trzy typy aplikacji: aplikacje na pełne ekran, układ siatki i układ siatki i układ siatki i układ siatki iUkład strony przewijania.Aplikacje na pełnym ekranie są zaprojektowane do funkcjonowania na stronie internetowej, a układ siatki oferuje elastyczne umieszczanie i przegrupowanie widżetów.Układ strony przewijania symuluje tradycyjne wrażenia ze strony internetowej, w której użytkownicy mogą przewijać treść. </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Szablony odgrywają kluczową rolę w opracowywaniu aplikacji GIS.Oferują punkt wyjścia, który można dalej dostosować i opracować zgodnie z potrzebami projektu.Te szablony można wyświetlić podgląd przed użyciem, aby zrozumieć, w jaki sposób widżety będą oddziaływać i spojrzeć w aplikacji. </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Builder doświadczenia pozwala na wysoki stopień elastyczności projektowania.Możliwe jest wybór różnych szablonów dla różnych stron w tej samej aplikacji i w razie potrzeby przełączać się między nimi.Oznacza to, że niektóre strony mogą używać układu siatki, podczas gdy inne stosują układ przewijania lub pełnego ekranu. </li>
+<li style = "font-size: 0.9EM; text-align: left; margines: 0; wyściółka: 0;"> Platforma pozwala również użytkownikom tworzyć własne szablony lub korzystać z wcześniej istniejących dostępnych w ArcGis Online.Opcja przeglądu i korzystania z szablonów tworzonych przez innych może zapewnić inspirację i przyspieszyć proces rozwoju. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile -header" style = "font -size: 1.1EM; font -Weight: Bold;"> wykład: ogólnie o szablonach - pełny ekran - Siatka - Scrollable </viv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład omówił tworzenie i wykorzystanie szablonów do aplikacji online ArcGIS.Szablony te pozwalają na spójną estetykę projektu w wielu aplikacjach i mogą być edytowane lub aktualizowane w razie potrzeby. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Kluczowe kroki w tworzeniu szablonu zostały podświetlone: ​​</li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Po pierwsze, istniejąca aplikacja jest edytowana i konfigurowana do pożądanej estetyki. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Następnie ta aplikacja jest zapisywana i generowany jest nowy szablon. </li> </li> </li> </li> </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Szablon musi zostać opublikowany, zanim będzie można go użyć. </li> </li> </li>
+<li style = "font-size: 0.9em; text-align: left; margines: 0; wyściółka: 0;"> Szablony można udostępnić publicznie lub udostępniane w korporacji do użytku przez innych użytkowników online ArcGIS.Ta funkcja umożliwia innym działom wykorzystanie tych szablonów, zwiększenie wydajności i spójności w różnych projektach. </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład wspomniał również o włączeniu określonych źródeł danych do szablonów.Jeśli użytkownicy mają dostęp do tych źródeł danych, będą widoczne w szablonie.Ta funkcja upraszcza zarządzanie danymi i poprawia użyteczność szablonów aplikacji. </li>
+<li style = "font-size: 0,9EM; text-align: lewy; margines: 0; wyściółka: 0;"> Wreszcie wykład podkreślił, że szablony te ułatwiają i ulepszają pracę dla konstruktora doświadczenia, tworząc tworzenienowe aplikacje bardziej wydajne i spójne. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Rozdział Sekcja 12-ArcGis Experience Builder (Edycja programisty) </iv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+<br>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Wykład: Zainstaluj xbld lokalnie i użyj go w ArcGis Online-Server-Client </iv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład szczegółowo opisuje proces instalowania konstruktora ArcGIS na lokalnym komputerze.Poniżej znajdują się kluczowe kroki: </li>
+<li style = "font-size: 0.9EM; text-align: left; margin: 0; wyściółka: 0;"> Pobierz i zainstaluj odpowiednią wersję Node.js.Node.js jest kluczowym warunkiem uruchamiania konstruktora doświadczeń. </li>
+<li style = "font-size: 0.9EM; text-align: left; margin: 0; wyściółka: 0;"> Pobierz najnowszą wersję ArcGis Experience Builder i rozpakuj pobrany plik. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Użyj konsoli cmd, aby zainicjować proces instalacji.Ten krok musi zostać wykonany dla dwóch środowisk: serwera i klienta.Serwer umożliwia aplikację pracując lokalnie, podczas gdy klient zezwala na ukończenie widżetów w aplikacji Builder Experience. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład podkreśla, że ​​zarówno serwer, jak i środowiska klienta są niezbędne, aby konstruktor doświadczeń mógł poprawnie funkcjonować.Serwer umożliwia aplikację działać lokalnie, a klient jest odpowiedzialny za włączenie ukończenia widżetów w aplikacji. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Wykład: jak wdrożyć dostosowane widżety XBLD na arcgis online-lokalnie </nv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład omawia proces dodawania niestandardowego widżetu do aplikacji w konstruktorze doświadczeń ESRI.Kluczowe kroki obejmują utworzenie aplikacji i dodanie mapy z warstwami danych, które będą wymagane przez niestandardowy widżet. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Proces dodawania niestandardowego widżetu polega na pobieraniu i rozpakowaniu widżetu, a następnie kopiowaniu i przeniesieniu go do odpowiedniegolokalizacja w kliencie, w szczególności do &#39; twoje rozszerzenie &#39;sekcja.Następnie konieczne jest ponowne uruchomienie klienta, aby widżet stał się widoczny. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Niestandardowy widżet działa poprzez automatyczne wybór źródła danych mapy, umożliwiając użytkownikowi tworzenie i tworzenie igrupy imion.Użytkownicy mogą następnie przeciągnąć i upuszczać poszczególne warstwy do tworzonych grup.Pozwala także użytkownikom włączać lub wyłączać poszczególne grupy.Ta funkcja zapewnia konfigurowalne wrażenia użytkownika, uwzględniając różne potrzeby i preferencje. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Ważnym wymogiem działania niestandardowego widżetu jest instalacja określonej biblioteki, która umożliwia przeciąganie i przeciąganie i-Funkcjonalność kropli.Wykład wspomina, że ​​ta biblioteka została zainstalowana przed demonstracją. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Po dodaniu niestandardowego widżetu i aplikacji zostanie zapisywana i odświeżona, wtyczka staje się widoczna na płótnie aplikacji, wskazując pomyślną integrację. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Wykład: Jak wdrożyć dostosowane widżety XBLD na arcgis online za pomocą AWS </nv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> wykładowca zapewnia przewodnik krok po kroku, w jaki sposób udostępnić aplikację w Amazon Web Services (AWS) Korzystanie z ArcGis Experience Builder. </li>
+<li style = "font-size: 0.9em; text-align: left; margin: 0; wyściółka: 0;"> Pobieranie i rozpakowanie aplikacji od ArcGis Experience Builder. </li>
+<li style = "font-size: 0.9em; text-align: left; margines: 0; Padding: 0;"> Edycja pliku konfiguracyjnego w celu uwzględnienia identyfikatora klienta nowej aplikacji utworzonej w ArcGis Online. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Przesłanie aplikacji do wiadra AWS S3, upewniając się, że wiadro jest ustawione na publiczne i że własność obiektu uprawnień do własności obiektówsą poprawnie skonfigurowane. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Konfigurowanie statycznego hostingu witryny dla wiadra i upublicznienia wszystkich przesłanych danych. </li> </li> </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Następnie nowa aplikacja jest tworzona w ArcGis Online, przy użyciu adresu URL pliku indeksu HTML z AWS S3wiadro. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wreszcie niestandardowa aplikacja jest osadzona w nowej aplikacji konstruktora ArcGIS za pomocą wbudowanego widżetu i aplikacjijest zapisywany, publikowany i aktywowany w ArcGIS online.Umożliwia to użytkownikom dostęp do niestandardowych widżetów i przechowywanie aplikacji w środowisku online ArcGIS. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Rozdział Sekcja 13-dodatkowa treść </iv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+<br>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Wykład: interfejs-tryb ekspresowy </div>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład obejmował proces tworzenia aplikacji konstruktora doświadczeń w trybie ekspresowym za pomocą ArcGIS Online.Tryb ekspresowy pozwala użytkownikom szybko tworzyć aplikacje za pomocą wstępnie zaprojektowanych szablonów.Kluczowe kroki w tym procesie obejmują aktywację konstruktora doświadczeń w ArcGIS Online, przejście na tryb ekspresowy, wybór szablonu i dostosowanie nazwy i wyglądu aplikacji. </li> </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Prezenter podkreślił możliwość podglądu i publikowania aplikacji w różnych trybach (tablet, telefon, duży ekran), dostosuj rozdzielczość, cofnij zmiany i dostosuj tryby udostępniania.Ważne jest, aby zauważyć, że wszelkie wprowadzone zmiany należy zapisać, a aplikacja musi zostać opublikowana, aby była widoczna dla użytkowników. </li>
+<li style = "font-size: 0,9EM; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład omówił również elastyczność oferowaną przez konstruktora doświadczenia w trybie ekspresowym, takie jak możliwość dodawania widżetów,Zmień ich zamówienie i skonfiguruj poszczególne widżety.Wyjaśniono, jak dodawać dane z różnych źródeł, takich jak mapy internetowe, WebScenes, grupy i organizacja użytkownika. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wreszcie prezenter wprowadził opcję przełączania z trybu ekspresowego na tryb pełnowymiarowy, umożliwiając szersze dostosowywanie.Użytkownicy mogą wykonać kopię swojej aplikacji w trybie ekspresowym, a następnie edytować ją w trybie pełnowymiarowym, zapewniając, że aplikacja oryginalnego trybu ekspresowego pozostanie nienaruszona.Podkreśla to wszechstronność ArcGis Online Builder. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile -header" style = "font -size: 1.1EM; font -Weight: Bold;"> Wykład: Odłączanie widoków - Reaktywność aplikacji - Pełny ekran - tablet - Phone </viv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład podkreśla znaczenie optymalizacji aplikacji GIS dla różnych rozmiarów ekranu, szczególnie dla urządzeń mobilnych, biorąc pod uwagę wpływ na wpływw sprawie szybkości wydajności i wrażenia użytkownika.Konieczne jest monitorowanie tego aspektu w całym procesie tworzenia aplikacji, zamiast czekać do końca. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> głośnik omawia proces dostosowywania widoków dla różnych rozmiarów ekranu za pomocą widżetów.Wyjaśniają, że modyfikacje nagłówka na mniejszym widoku (jak smartfon) będą odzwierciedlać widok główny (większy).Na przykład, jeśli logo zostanie usunięte z widoku mobilnego, zniknie również z większego formatu.Aby tego uniknąć, prezenter sugeruje powielanie widżetów i edytowanie kopii dla widoku telefonu komórkowego, zapewniając, że strona główna pozostaje niezmieniona. </li>
+<li style = "font-size: 0.9em; text-align: left; margines: 0; wyściółka: 0;"> Wykład podkreśla także koncepcję „Listy oczekujących”W przypadku widżetów, w których elementy można umieścić, a następnie przenieść do pożądanego miejsca.Ta funkcja umożliwia większą dostosowywanie i kontrolę nad projektowaniem i funkcjonalnością aplikacji. </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> głośnik wskazuje, że niektóre funkcje mogą nie działać dobrze na urządzeniach o mniejszych rozdzielczości.W takich przypadkach zalecają pozostawienie wiadomości dla użytkownika, wskazując, że aplikacja nie jest przeznaczona dla urządzeń o małej rozdzielczości. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wreszcie prezenter porusza potrzebę zarządzania widżetami w wielu widokach aplikacji.Wszelkie zmiany dokonane w jednym widoku (takie jak dodanie lub usunięcie widżetu) będą odzwierciedlone we wszystkich innych widokach.Dlatego podczas manipulowania widżetami.Głośnik używa terminu „tryby wyświetlania”Aby opisać, jak aplikacja pojawia się na różnych urządzeniach. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1em; font-Weight: Bold;"> Wykład: Kopiowanie widżetów między stronami </iv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> aplikacja konstruktora doświadczeń przez ESRI zapewnia możliwość poruszania widżetów, w tym wykresów między różnymi stronami w aplikacji.Odbywa się to przy użyciu skrótów klawiatury CTRL-C i CTRL-V do kopiowania i wklejania pożądanego widżetu z jednej strony na drugą. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Dodatkowo aplikacja Builder Experience oferuje możliwość modyfikacji źródła danych widżetu, na przykład wykres, aby odpowiada wizualizacji warstwy na mapie.Zapewnia to, że wykres jest responsywny i dokładnie reprezentuje bieżące dane przeglądane na mapie. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Proces poruszania się i modyfikowania widżetów w aplikacji jest prosty i wydajny, oszczędzając użytkowników czas i wysiłek związany zOdtwarzanie tego samego widżetu wiele razy.Ta funkcja poprawia wrażenia użytkownika i promuje wydajność w tworzeniu i dostosowywaniu aplikacji GIS. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1EM; font-Weight: Bold;"> Wykład: aktualizacja danych-obcina-dołącz </iv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Wykład wyjaśnia proces aktualizacji danych pod względem geometrii i atrybutów w aplikacji budowniczej bez doświadczenia bez aplikacji budowniczejOdłączenie widżetów od danych. </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Proces zaczyna się od zlokalizowania danych do zastąpienia w portalu, w tym przypadku narciarskie pochylają się dane dotyczące danych.Dane te są dodawane do mapy i identyfikowane jako usługa z dostępem do tabeli atrybutów. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Aby zastąpić te dane nowymi, zaktualizowanymi danymi, tabela skrócona &#39;Narzędzie służy do usuwania wszystkich rekordów z naszej usługi.Powoduje to znikanie danych z tej konkretnej usługi, co sprawia, że ​​warstwy i tabela atrybutów jest pusta na mapie sieci.Jednak widżety w aplikacji Builder Experience nadal używają tego źródła, ale nie wyświetlają danych, ponieważ tabela jest pusta. </li>
+<li style = "font-size: 0,9EM; text-align: lewy; margines: 0; wyściółka: 0;"> Następny krok polega na użyciu &#39; append &#39;Narzędzie w aplikacji ArcGIS Pro, aby załadować nowe dane do usługi.Ważne jest, aby pola są spójne dla najlepszego dodatku.Usługa w tym przypadku jest celem. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Po załadowaniu danych i zapisaniu aplikacji widżety są nadal skonfigurowane, ale teraz używają nowych zasobów.W ten sposób dane można szybko i bezpiecznie aktualizować w celu uzyskania ważności w ArcGis Online. </li>
+</ul>
+</div> </div>
+<div class = "tile" style = "border: 1px solid #e0e0e0; margines-bottom: 10px;">
+<div class = "tile-header" style = "font-size: 1.1em; font-Weight: Bold;"> Wykład: general & ndash;Survey123 </viv>
+<div class = "tile-content" style = "margin: 0; wyściółka: 0;">
+
+<ul style = "List-Style Type: Disc; List-Style-Stypition: Inside;">
+<li style = "font-size: 0,9EM; text-align: lewy; margines: 0; wyściółka: 0;"> Utworzenie nowej ankiety w Survey123 generuje kilka elementów i widoków.Po opublikowaniu ankiety powstaje folder, w którym znajdują się te elementy, w tym sama ankieta i zasoby do edycji.Aplikacja Survey123 obejmuje również rozszerzenia, takie jak Survey123 Connect do użycia komputerów stacjonarnych. </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> Po utworzeniu ankiety powstaje warstwa hostowna, a dwa osobne widoki są generowane z tej warstwy.Pierwszy widok dotyczy formularzy, podczas gdy drugi jest widokiem wyniku.Każdy widok odgrywa własną unikalną rolę w aplikacji Survey123. </li>
+<li style = "font-size: 0,9em; text-align: lewy; margines: 0; wyściółka: 0;"> widoki można porównać do podzbiorów dużej bazy danych, oferując możliwość oddzielenia i edytowania danych w razie potrzeby.Istnieją one w kontekście większej warstwy hostownej i mogą być używane do tworzenia nowych widoków. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> Widok formularzy jest edytowalny, umożliwiając użytkownikom wypełnienie ankiety.I odwrotnie, widok wyników jest statyczny, prezentując wyniki ankiety bez zezwolenia na zmiany.Ten pogląd można edytować, jeśli jest to absolutnie konieczne, ale ogólnie ma na celu zachowanie integralności danych zebranych z ankiety. </li>
+<li style = "font-size: 0.9em; text-align: lewy; margines: 0; wyściółka: 0;"> utworzone warstwa i widoki są edytowalne, jak widać w ustawieniach.Ta elastyczność pozwala na dostosowania oparte na wprowadzaniu i potrzeb użytkownika, zapewniając, że ankieta pozostaje istotna i przydatna. </li>
+</ul>
+</div> </div>
