@@ -12,6 +12,26 @@
   var loaded = false;
   var lastFocus = null;
 
+  var TEXT = {
+    en: {
+      title: 'Your choice about cookies',
+      about: 'With your permission, we use cookies from <strong>Google Analytics</strong> and <strong>Hotjar</strong> to see how this page is used and to improve it. We do not use them for ads personalization. If you reject them, the page works in the same way. You can change your choice at any time under “Cookie settings” at the bottom of the page.',
+      privacy: '<a href="privacy.html">Privacy and cookies</a>', google: 'How Google uses data',
+      necessary: '<strong>Necessary</strong> Remembers your cookie choice. Always on.',
+      analytics: '<strong>Analytics</strong> Google Analytics and Hotjar: pages viewed, clicks and scrolling.',
+      reject: 'Reject all', accept: 'Accept all', customize: 'Customize', save: 'Save my choice'
+    },
+    pl: {
+      title: 'Twój wybór dotyczący plików cookie',
+      about: 'Za Twoją zgodą używamy plików cookie <strong>Google Analytics</strong> i <strong>Hotjar</strong>, aby sprawdzić, jak używana jest ta strona, i ją ulepszać. Nie służą do personalizacji reklam. Jeśli je odrzucisz, strona będzie działać tak samo. Wybór możesz zmienić w każdej chwili w „Ustawieniach cookie” na dole strony.',
+      privacy: '<a href="privacy-pl.html">Prywatność i pliki cookie</a>', google: 'Jak Google używa danych',
+      necessary: '<strong>Niezbędne</strong> Zapamiętują Twój wybór. Zawsze włączone.',
+      analytics: '<strong>Analityczne</strong> Google Analytics i Hotjar: odwiedzone strony, kliknięcia i przewijanie.',
+      reject: 'Odrzuć wszystkie', accept: 'Akceptuj wszystkie', customize: 'Dostosuj', save: 'Zapisz mój wybór'
+    }
+  };
+  var t = TEXT[document.documentElement.lang] || TEXT.en;
+
   function read() {
     try {
       var c = JSON.parse(localStorage.getItem(KEY));
@@ -86,19 +106,19 @@
     banner.setAttribute('aria-labelledby', 'cookie-title');
     banner.innerHTML =
       '<div class="cookie-text">' +
-        '<h2 id="cookie-title">Your choice about cookies</h2>' +
-        '<p>With your permission, we use cookies from <strong>Google Analytics</strong> and <strong>Hotjar</strong> to see how this page is used and to improve it. We do not use them for ads personalization. If you reject them, the page works in the same way. You can change your choice at any time under “Cookie settings” at the bottom of the page.</p>' +
-        '<p><a href="privacy.html">Privacy and cookies</a> · <a href="https://business.safety.google/privacy/" target="_blank" rel="noopener">How Google uses data</a></p>' +
+        '<h2 id="cookie-title">' + t.title + '</h2>' +
+        '<p>' + t.about + '</p>' +
+        '<p>' + t.privacy + ' · <a href="https://business.safety.google/privacy/" target="_blank" rel="noopener">' + t.google + '</a></p>' +
         '<div id="cookie-options" hidden>' +
-          '<label><input type="checkbox" checked disabled> <span><strong>Necessary</strong> Remembers your cookie choice. Always on.</span></label>' +
-          '<label><input type="checkbox" id="cookie-analytics"> <span><strong>Analytics</strong> Google Analytics and Hotjar: pages viewed, clicks and scrolling.</span></label>' +
+          '<label><input type="checkbox" checked disabled> <span>' + t.necessary + '</span></label>' +
+          '<label><input type="checkbox" id="cookie-analytics"> <span>' + t.analytics + '</span></label>' +
         '</div>' +
       '</div>' +
       '<div class="cookie-actions">' +
-        '<button type="button" id="reject-cookies">Reject all</button>' +
-        '<button type="button" id="accept-cookies">Accept all</button>' +
-        '<button type="button" id="customize-cookies" class="cookie-link" aria-expanded="false" aria-controls="cookie-options">Customize</button>' +
-        '<button type="button" id="save-cookies" class="cookie-link" hidden>Save my choice</button>' +
+        '<button type="button" id="reject-cookies">' + t.reject + '</button>' +
+        '<button type="button" id="accept-cookies">' + t.accept + '</button>' +
+        '<button type="button" id="customize-cookies" class="cookie-link" aria-expanded="false" aria-controls="cookie-options">' + t.customize + '</button>' +
+        '<button type="button" id="save-cookies" class="cookie-link" hidden>' + t.save + '</button>' +
       '</div>';
     document.body.appendChild(banner);
 
