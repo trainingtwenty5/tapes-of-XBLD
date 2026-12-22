@@ -285,8 +285,8 @@ section[id], .tile, #main-container { scroll-margin-top: var(--header-h); }
 .checks li::after { content: ''; position: absolute; left: 6px; top: 14px; width: 10px; height: 5px; border: solid #fff; border-width: 0 0 2px 2px; transform: rotate(-45deg); }
 .split--instructor { grid-template-columns: 300px minmax(0, 1fr); max-width: 980px; margin: 0 auto; }
 .portrait { position: relative; }
-.portrait img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; object-position: center top; border-radius: 12px; background: #dbe4f0; box-shadow: var(--shadow-lg); }
-.portrait span { position: absolute; left: -12px; bottom: -14px; padding: 8px 20px; border-radius: 25px; background: var(--gradient); color: #fff; font-size: 14px; font-weight: 600; box-shadow: var(--shadow-md); }
+.portrait img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; object-position: center top; border-radius: 50%; background: #dbe4f0; box-shadow: var(--shadow-lg); }
+.portrait span { position: absolute; left: 50%; bottom: -12px; transform: translateX(-50%); white-space: nowrap; padding: 8px 20px; border-radius: 25px; background: var(--gradient); color: #fff; font-size: 14px; font-weight: 600; box-shadow: var(--shadow-md); }
 .split h3 { font-size: 26px; }
 .split p { margin-top: 14px; }
 .social { display: flex; gap: 12px; margin: 24px 0 0; padding: 0; list-style: none; }
